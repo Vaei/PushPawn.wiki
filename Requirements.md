@@ -5,9 +5,9 @@
 > [!Important]
 > PushPawn was built on UE5.2.
 
-However, this could likely be rebuilt with ease in earlier engine versions.
-
-If you're C++ only, then the only asset you will need is `CV_PushPawn_VelocityToStrength`.
+> [!TIP]
+> However, this could likely be rebuilt with ease in earlier engine versions.<br>
+> If you're C++ only, then the only asset you will need is `CV_PushPawn_VelocityToStrength`.
 
 > [!WARNING]  
-> This has not been tested
+> Earlier versions have not been tested
