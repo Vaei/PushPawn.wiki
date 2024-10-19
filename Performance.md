@@ -1,5 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
+## Optimization
+
 > [!IMPORTANT]
 > Push Pawn activates abilities whenever two pawns come into contact, which means that the activation can be numerous
 
@@ -23,3 +25,21 @@ For the sake of maximizing performance, classes have been marked with `final`
 
 > [!TIP]
 > Advanced users seeking maximum optimization may consider adding behaviour to `IPusheeInstigator::GetPusheeCollisionShape()` that adds minor variations to collision size for identical characters, but you will need to ensure this is net synced!
+
+## Large Character Counts
+
+> [!NOTE]
+> There is no real limitation with large character counts and PushPawn
+> <br>However, it should be factored in and some additional work will be required to manage this
+> <br>How you handle this will depend entirely on your project and use-case
+
+> [!WARNING]
+> The scan ability keeps the `UAbilitySystemComponent` ticking at all times due to it's `WaitForPushTargets` task
+> <br>You should pause or resume the scanning based on significance and other such factors using using `IPusheeInstigator::GetPushPawnScanPausedDelegate()`
+
+There is no need to search for nearby characters if:
+ * We're an AI-Controlled Character and no players are aware of us at all
+ * No one is close enough to collide within thresholds defined by potential latency and movement capabilities
+
+> [!TIP]
+> When reactivating, Pawns will smoothly eject each other if overlapping, this won't cause teleports
