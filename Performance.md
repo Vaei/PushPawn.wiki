@@ -26,6 +26,9 @@ For the sake of maximizing performance, classes have been marked with `final`
 > [!TIP]
 > Advanced users seeking maximum optimization may consider adding behaviour to `IPusheeInstigator::GetPusheeCollisionShape()` that adds minor variations to collision size for identical characters, but you will need to ensure this is net synced!
 
+## Profiling
+Push Pawn implements `TRACE_CPUPROFILER_EVENT_SCOPE()` where appropriate, so you will get meaningful traces to observe in Unreal Insights.
+
 ## Large Character Counts
 
 > [!NOTE]
