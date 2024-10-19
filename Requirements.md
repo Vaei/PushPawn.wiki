@@ -2,8 +2,12 @@
 
 ## Minimum Engine Version
 
-UE5.2 is required for Content, however this could likely be rebuilt with ease in earlier engine versions.
+> [!Important]
+> PushPawn was built on UE5.2.
+
+However, this could likely be rebuilt with ease in earlier engine versions.
 
 If you're C++ only, then the only asset you will need is `CV_PushPawn_VelocityToStrength`.
 
-Please note, this has not been tested.
+> [!WARNING]  
+> This has not been tested
