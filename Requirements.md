@@ -11,3 +11,19 @@
 
 > [!WARNING]  
 > Earlier versions have not been tested
+
+## UCharacterMovementComponent
+> [!NOTE]
+> The default PushPawn Push Action uses root motion sources to apply a force.<br>
+> If you handle this differently, this section is possibly irrelevant for you.
+
+`UCharacterMovementComponent` does not allow root motion sources to function while anim root motion is in progress. Therefore, PushPawn effectively becomes disabled while root motion montages are playing!
+
+To fix this, derive from `UCharacterMovementComponent` and override `ApplyRootMotionToVelocity`. Copy/paste the function from the engine, but comment away the first `return;` statement. That's it.
+
+Don't accidentally call `Super::ApplyRootMotionToVelocity()`.
+
+> [!IMPORTANT]
+> [PR has been submitted with the fix aimed at UE5.6](https://github.com/EpicGames/UnrealEngine/pull/12366)<br>
+> Has been posted to UDN and Epic have made a note to specifically review this<br>
+> Until this is added, there is no fix for Blueprint-only users :worried:
