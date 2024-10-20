@@ -13,12 +13,14 @@
 > Earlier versions have not been tested
 
 ## Difficulty Level
-> [!CAUTION]
-> Advanced C++
-> <br>Beginners will struggle with this
+> [!NOTE]
+> **Intermediate** difficulty :triumph: for Blueprint based projects
+> <br>Blueprint only projects can use PushPawn
+> <br>C++ highly recommended for performance, if possible
 
-> [!IMPORTANT]
-> Blueprint friendly additions are coming!
+> [!CAUTION]
+> **Advanced** difficulty :cursing_face: for C++ users
+> <br>Beginners will struggle with this considerably
 
 ## UCharacterMovementComponent
 > [!NOTE]
