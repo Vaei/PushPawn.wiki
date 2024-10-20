@@ -11,4 +11,5 @@
 
 ## Guides
 * [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
-* [Extending Blueprint Support](https://github.com/Vaei/PushPawn/wiki/Extending-Blueprint-Support)
+* [Blueprint Only Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
+* [C++ Project](https://github.com/Vaei/PushPawn/wiki/C++-Project)
