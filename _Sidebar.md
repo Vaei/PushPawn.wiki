@@ -4,7 +4,7 @@
 * [Example Projects](https://github.com/Vaei/PushPawn/wiki/Example-Projects)
 
 ## Push Pawn
-* [Overview](https://github.com/Vaei/PushPawn/wiki/Overview)
+* [Overview](https://github.com/Vaei/PushPawn/wiki/)
 * [Requirements](https://github.com/Vaei/PushPawn/wiki/Requirements)
 * [Limitations](https://github.com/Vaei/PushPawn/wiki/Limitations)
 * [Performance](https://github.com/Vaei/PushPawn/wiki/Performance)
