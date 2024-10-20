@@ -9,8 +9,6 @@
 * [Limitations](https://github.com/Vaei/PushPawn/wiki/Limitations)
 * [Performance](https://github.com/Vaei/PushPawn/wiki/Performance)
 
-***
-
 ## Guides
 * [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
 * [Extending Blueprint Support](https://github.com/Vaei/PushPawn/wiki/Extending-Blueprint-Support)
