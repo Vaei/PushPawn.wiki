@@ -17,7 +17,7 @@
 > **Intermediate** difficulty :triumph: for Blueprint based projects
 > <br>Blueprint only projects can use PushPawn
 > <br>C++ highly recommended for performance, if possible
-> <br>Must have a functional ability component
+> <br>Must have a functional Ability System Component
 
 > [!CAUTION]
 > **Advanced** difficulty :cursing_face: for C++ users
