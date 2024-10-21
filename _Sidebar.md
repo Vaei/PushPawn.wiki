@@ -8,6 +8,7 @@
 * [Requirements](https://github.com/Vaei/PushPawn/wiki/Requirements)
 * [Limitations](https://github.com/Vaei/PushPawn/wiki/Limitations)
 * [Performance](https://github.com/Vaei/PushPawn/wiki/Performance)
+* [Debugging](https://github.com/Vaei/PushPawn/wiki/Debugging)
 
 ## Guides
 * [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
