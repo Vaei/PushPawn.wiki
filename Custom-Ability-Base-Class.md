@@ -17,6 +17,7 @@ LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the
 ## Normal Difficulty
 > [!NOTE]
 > If you can define your custom base ability in a plugin then you can fork Push Pawn and have it inherit that
+> <br>If you are not comfortable with forking, then stash / pull / apply stash may be sufficient for you
 
 ## Hard Difficulty
 > [!CAUTION]
