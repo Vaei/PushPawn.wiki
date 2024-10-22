@@ -5,8 +5,8 @@
 
 > [!IMPORTANT]
 > This covers any use-case where a separate shape is used instead of the root component
-> <br>The most common use-case will be a character that wants box collisions, but also supports spheres and non-character Pawns
-> <br>Consider using a horizontal capsule too!
+> <br>Box collisions for characters will be the most common use-case, but supports spheres and non-character Pawns too
+> <br>You can use a horizontal capsule!
 
 > [!NOTE]
 > This guide assumes you already have PushPawn setup and fully functional
