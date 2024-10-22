@@ -8,17 +8,17 @@
 
 LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in Push Pawn cannot do, as Push Pawn is a plugin. This is reasonably common practice beyond LyraShooter.
 
-## Probably-Easy-Difficulty
+## Easy Difficulty
 > [!TIP]
 > You can simply provide consideration in your code-base to allow abilities derived from `UPushPawn_Ability`
 > <br>How difficult, and how much of a chore that is, really depends on your own project
 > <br>This is generally the recommended solution if available to you, because it requires no changes to PushPawn
 
-## Normal-Difficulty
+## Normal Difficulty
 > [!TIP]
 > If you can define your custom base ability in a plugin then you can fork Push Pawn and have it inherit that
 
-## Hard-Difficulty
+## Hard Difficulty
 > [!CAUTION]
 > The final option is to move all abilities and tasks out of PushPawn and into your own project
 > <br>You may wish to fork Push Pawn to provide a version free of the original abilities and tasks, or you may use different names in your own project
