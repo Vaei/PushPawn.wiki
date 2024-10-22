@@ -17,4 +17,4 @@
 
 ## General Guides
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
-* [Box Collisions](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
+* [Box Collisions & More](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
