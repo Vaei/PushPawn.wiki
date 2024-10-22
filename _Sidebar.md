@@ -10,7 +10,10 @@
 * [Performance](https://github.com/Vaei/PushPawn/wiki/Performance)
 * [Debugging](https://github.com/Vaei/PushPawn/wiki/Debugging)
 
-## Guides
+## Setup Guides
 * [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
-* [Blueprint Only Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
-* [C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
+* [Blueprint](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
+* [C++](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
+
+## General Guides
+* [Box Collisions](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
