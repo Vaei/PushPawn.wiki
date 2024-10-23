@@ -1,9 +1,15 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-> [!IMPORTANT]
+> [!NOTE]
 > This guide truly starts from square zero, as if you haven't even made a project yet
-> <br>The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
-> <br>If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
+> <br>Feel free to skip ahead as needed
+
+> [!IMPORTANT]
+> The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
+> <br>If you have a project with GAS functional you don't need to do this
+
+> [!WARNING]
+> If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
