@@ -25,3 +25,8 @@ Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
 > This setting expects all Pawns to use PushPawn
 > <br>Otherwise, you may want to change these settings on the Character's Collision Capsule instead
 > <br>Or, add an additional preset for them to use
+
+## Optional Camera Channel
+> [!TIP]
+> For the purpose of this tutorial, I shall also modify the `CharacterMesh` preset to `Ignore` the `Camera` channel
+> <br>This stops the mesh blocking the camera
