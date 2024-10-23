@@ -11,10 +11,16 @@
 > [!WARNING]
 > If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
+TODO - This guide is NOT ready
+
 # Create Third Person Template
 
 # Rename Character
 This makes it cleaner for the purpose of the guide, you don't need to do this.
+
+If C++, rename AMyCharacter. It will break your blueprints if you don't use redirector.
+
+Rename the BP to BP_MyCharacter
 
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
