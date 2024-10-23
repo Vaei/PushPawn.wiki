@@ -17,6 +17,11 @@ Add a New Trace Channel named `PushPawn`, set the `Default Response` to `Ignore`
 > [!WARNING]
 > Ensure you add a `Trace Channel` and don't accidentally add an `Object Channel` instead
 
-# Collision Settings
+Expand the `Preset` category and double click the `Pawn` preset to change settings.
 
-Open
+Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
+
+> [!IMPORTANT]
+> This setting expects all Pawns to use PushPawn
+> <br>Otherwise, you may want to change these settings on the Character's Collision Capsule instead
+> <br>Or, add an additional preset for them to use
