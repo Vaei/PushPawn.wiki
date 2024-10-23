@@ -1,14 +1,22 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!WARNING]
-> It is expected you have completed TODO<< SETUP
+> It is expected you have completed TODO<< new proj setup
 
 > [!IMPORTANT]
 > For the purpose of this guide, the character has been renamed `AMyCharacter : public ACharacter`
 
+# C++ Setup
+
+## Build.cs
+Add "PushPawn" to your `PrivateDependencyModuleNames` or `PublicDependencyModuleNames`.
+
+Private is sufficient for the purpose of this tutorial, but if you want to extend your own abilities then you'll want public.
+
 ## Inherit Interfaces
 > [!TIP]
-> This guide enables PushPawn for everything, if you want only AI character to push only Players, your Player Character would implement `IPusheeInstigator` and your AI character would implement `IPusherTarget`
+> This guide enables PushPawn for everything
+> <br>If you want only AI character to push only Players, your Player Character implements `IPusheeInstigator` and your AI character implements `IPusherTarget`
 
 ```cpp
 class AMyCharacter : public ACharacter
@@ -16,6 +24,15 @@ class AMyCharacter : public ACharacter
 	, public IPusherTarget	    // PUSHPAWN - Respond to Pushees that we push, and hand them our push ability
 ```
 
+Add a property containing the ability you want to push others with:
+```cpp
+UPROPERTY(EditDefaultsOnly, Category=PushPawn)
+TSubclassOf<UGameplayAbility> PushAbilityToGrant;
+```
+Example function for testing if we can be pushed, or push. Most projects will implement this in some manner:
+```cpp
+bool IsDead() const { return false; }
+```
 If you want to be able to pause scanning at any time, add the delegate and helper function:
 ```cpp
 UFUNCTION(BlueprintCallable, Category=PushPawn)
@@ -28,7 +45,7 @@ void PausePushPawnScan(bool bPause)
 FOnPushPawnScanPaused OnPushPawnScanPaused;
 ```
 
-Implement interfaces
+Implement interfaces:
 ```cpp
 /* IPusheeInstigator Interface */
 virtual bool IsPushable() const override { return !IsPendingKillPending() && !IsDead(); }
@@ -47,3 +64,28 @@ virtual bool IsPushCapable() const override { return !IsPendingKillPending() && 
 virtual bool CanPushPawn(const AActor* PusheeActor) const override { return /* !PusheeCharacter->IsDead() */ true; }
 /* ~IPusherTarget Interface */
 ```
+
+Define remaining functions:
+```cpp
+FVector AMyCharacter::GetPusheeAcceleration() const
+{
+	return GetCharacterMovement() ? GetCharacterMovement()->GetCurrentAcceleration() : FVector::ZeroVector;
+}
+
+bool AMyCharacter::IsPusheeMovingOnGround() const
+{
+	return GetCharacterMovement() ? GetCharacterMovement()->IsMovingOnGround() : false;
+}
+
+FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
+{
+	return UPushStatics::GetDefaultPusheeCollisionShape(this, EPushCollisionType::Capsule, GetRootComponent());
+}
+
+void AMyCharacter::GatherPushOptions(const FPushQuery& PushQuery, FPushOptionBuilder& OptionBuilder)
+{
+	UPushStatics::GatherPushOptions(PushAbilityToGrant, this, PushQuery, OptionBuilder);
+}
+```
+
+That completes the C++ side. Compile and open the editor.
