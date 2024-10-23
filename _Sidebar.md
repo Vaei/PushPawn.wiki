@@ -12,6 +12,7 @@
 
 ## Setup Guides
 * [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
+* [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 * [Blueprint](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 * [C++](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
 
