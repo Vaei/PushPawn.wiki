@@ -1,9 +1,9 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-> [!WARNING]
-> It is expected you have completed [New Project Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup) & [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
-
 > [!IMPORTANT]
+> It is expected you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project) and [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
+
+> [!NOTE]
 > For the purpose of this guide, the character has been renamed `AMyCharacter : public ACharacter`
 
 # C++ Setup
