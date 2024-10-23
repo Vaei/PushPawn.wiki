@@ -11,6 +11,11 @@
 > [!WARNING]
 > If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
+# Create Third Person Template
+
+# Rename Character
+This makes it cleaner for the purpose of the guide, you don't need to do this.
+
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
 
