@@ -15,12 +15,8 @@ TODO - This guide is NOT ready
 
 # Create Third Person Template
 
-# Rename Character
-This makes it cleaner for the purpose of the guide, you don't need to do this.
-
-If C++, rename AMyCharacter. It will break your blueprints if you don't use redirector.
-
-Rename the BP to BP_MyCharacter
+# Character Name
+For purpose of this guide, the character is named `AMyCharacter`
 
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
