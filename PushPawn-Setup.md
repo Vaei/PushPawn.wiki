@@ -4,6 +4,10 @@
 > This section is required prior to both C++ and BP setup guides
 > <br>Ensure you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
 
+# Install PushPawn
+TODO
+
+# Trace Channel
 Open Project Settings: Edit ➜ Project Settings
 
 Navigate to: Engine ➜ Collision
@@ -12,3 +16,7 @@ Add a New Trace Channel named `PushPawn`, set the `Default Response` to `Ignore`
 
 > [!WARNING]
 > Ensure you add a `Trace Channel` and don't accidentally add an `Object Channel` instead
+
+# Collision Settings
+
+Open
