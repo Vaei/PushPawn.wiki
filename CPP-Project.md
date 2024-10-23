@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!WARNING]
-> It is expected you have completed TODO<< new proj setup
+> It is expected you have completed [New Project Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup) & [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 
 > [!IMPORTANT]
 > For the purpose of this guide, the character has been renamed `AMyCharacter : public ACharacter`
