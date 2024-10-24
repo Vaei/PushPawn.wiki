@@ -1,26 +1,102 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-> [!NOTE]
-> This guide truly starts from square zero, as if you haven't even made a project yet
-> <br>Feel free to skip ahead as needed
-
 > [!IMPORTANT]
 > The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
 > <br>If you have a project with GAS functional you don't need to do this
 > <br>PushPawn will not be relevant during this guide, we will only establish the prerequisites
 
+> [!TIP]
+> This guide truly starts from square zero, as if you haven't even made a project yet
+> <br>Feel free to skip ahead as needed
+
+> [!CAUTION]
+> Unreal Engine **5.2** and earlier require C++ to call `UAbilitySystemGlobals::Get().InitGlobalData()`
+> <br>This means you either need a plugin that performs this for you in your blueprint only project
+> <br>Or, you will need to make a C++ project
+> <br>From **5.3** onwards, this is done for you by the engine itself
+
 > [!WARNING]
 > If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
+
 TODO - This guide is NOT ready
+
+# C++ vs Blueprint
+
+> [!IMPORTANT]
+> PushPawn is a very active system, running in a blueprint virtual machine is expensive
+> <br>Blueprint vs C++ should be a question of your capability when making the choice
+> <br>Always use C++ if you are capable of doing so
 
 # Create Third Person Template
 
-Create a Third Person Template. Both 
+Create a Third Person Template.
 
 > [!NOTE]
 > For the purpose of this guide, the character is `AMyCharacter : public ACharacter`
 
+# Init Ability System
+> [!WARNING]
+> Unreal Engine **5.2** and earlier _only_
+> <br>**5.3+** should skip this step
+
+Create an asset manager class `UMyAssetManager : public UAssetManager`
+
+Initialize as follows:
+
+```cpp
+// MyAssetManager.h
+virtual void StartInitialLoading() override;
+```
+
+```cpp
+// MyAssetManager.cpp
+#include "AbilitySystemGlobals.h"
+
+void UMyAssetManager::StartInitialLoading()
+{
+	Super::StartInitialLoading();
+
+	UAbilitySystemGlobals::Get().InitGlobalData();
+}
+```
+
+# Add Ability System Component
+`UAbilitySystemComponent` (ASC) typically goes on `APlayerState` but for this minimal example we will put it on the `ACharacter`.
+
+> [!TIP]
+> If only used for Pushpawn then the Character is the appropriate owner of the ASC
+> <br>Player State owner is outside the scope of this guide
+
+Open your character blueprint and add the AbilitySystem
+
+![UnrealEditor-Win64-DebugGame_2024-10-24_15-30-52](https://github.com/user-attachments/assets/60425e86-7f85-4b9a-86d2-b5c18f13c0e5)
+
+> [!TIP]
+> C++ users should add this in C++ and implement the `IAbilitySystemInterface`
+> <br>Then override `GetAbilitySystemComponent()` to return your ASC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TODO - Nuke this
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
 
