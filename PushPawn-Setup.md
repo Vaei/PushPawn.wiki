@@ -28,5 +28,5 @@ Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
 
 ## Optional Camera Channel
 > [!TIP]
-> For the purpose of this tutorial, I shall also modify the `CharacterMesh` preset to `Ignore` the `Camera` channel
+> For the purpose of this tutorial, I will also modify the `Pawn` and `CharacterMesh` presets to `Ignore` the `Camera` channel
 > <br>This stops the mesh blocking the camera
