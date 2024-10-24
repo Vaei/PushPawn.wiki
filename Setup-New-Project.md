@@ -16,6 +16,8 @@ TODO - This guide is NOT ready
 
 # Create Third Person Template
 
+Create a Third Person Template. Both 
+
 > [!NOTE]
 > For the purpose of this guide, the character is `AMyCharacter : public ACharacter`
 
