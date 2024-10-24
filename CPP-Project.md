@@ -4,7 +4,7 @@
 > It is expected you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project) and [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 
 > [!NOTE]
-> For the purpose of this guide, the character has been renamed `AMyCharacter : public ACharacter`
+> For the purpose of this guide, the character has been named `AMyCharacter : public ACharacter`
 
 # C++ Setup
 
