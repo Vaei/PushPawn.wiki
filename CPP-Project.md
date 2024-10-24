@@ -13,7 +13,7 @@ Add "PushPawn" to your `PrivateDependencyModuleNames` or `PublicDependencyModule
 
 Private is sufficient for the purpose of this tutorial, but if you want to extend your own abilities then you'll want public.
 
-## Inherit Interfaces
+## Implement Push Interfaces
 > [!TIP]
 > This guide enables PushPawn for everything
 > <br>If you want only AI character to push only Players, your Player Character implements `IPusheeInstigator` and your AI character implements `IPusherTarget`
@@ -24,6 +24,7 @@ class AMyCharacter : public ACharacter
 	, public IPusherTarget	    // PUSHPAWN - Respond to Pushees that we push, and hand them our push ability
 ```
 
+## Ability Handling
 Add a property containing the ability you want to push others with:
 ```cpp
 UPROPERTY(EditDefaultsOnly, Category=PushPawn)
@@ -48,6 +49,48 @@ AMyCharacter::AMyCharacter()
 > [!TIP]
 > This can later be changed to your derived ability
 
+## Give Scan Ability
+Declare a handle we can use to reference the scan ability later:
+```cpp
+FGameplayAbilitySpecHandle PushScanAbilityHandle;
+```
+Override:
+```cpp
+virtual void PossessedBy(AController* NewController) override;
+virtual void UnPossessed() override;
+```
+```cpp
+void AMyCharacter::PossessedBy(AController* NewController)
+{
+	Super::PossessedBy(NewController);
+
+	if (HasAuthority() && NewController)
+	{
+		// Grant the PushPawn scan ability. NOTE: This probably isn't the best way to get the ASC
+		if (UAbilitySystemComponent* ASC = GetComponentByClass<UAbilitySystemComponent>())
+		{
+			PushScanAbilityHandle = ASC->K2_GiveAbility(PushPawnScanAbility);
+		}
+	}
+}
+
+void AMyCharacter::UnPossessed()
+{
+	if (HasAuthority() && PushScanAbilityHandle.IsValid())
+	{
+		// Remove the PushPawn scan ability. NOTE: This probably isn't the best way to get the ASC
+		if (UAbilitySystemComponent* ASC = GetComponentByClass<UAbilitySystemComponent>())
+		{
+			ASC->ClearAbility(PushScanAbilityHandle);
+		}
+	}
+	Super::UnPossessed();
+}
+```
+> [!WARNING]
+> Do not try to activate the push ability, it will handle this itself
+
+## Interface Helper Functions
 Example function for testing if we can be pushed, or push. Most projects will implement this in some manner:
 ```cpp
 bool IsDead() const { return false; }
@@ -64,6 +107,7 @@ void PausePushPawnScan(bool bPause)
 FOnPushPawnScanPaused OnPushPawnScanPaused;
 ```
 
+## Interface Implementation
 Implement interfaces:
 ```cpp
 /* IPusheeInstigator Interface */
