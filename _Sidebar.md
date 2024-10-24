@@ -17,5 +17,6 @@
 * [C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
 
 ## General Guides
+* [Network Testing Settings](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 * [Box Collisions & More](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
