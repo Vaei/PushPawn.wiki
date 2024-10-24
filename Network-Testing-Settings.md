@@ -2,6 +2,7 @@
 
 > [!IMPORTANT]
 > When setting up PushPawn its we should add latency to simulate a multiplayer environment
+> <br>This guide will simulate **~150ms**
 
 Open the play settings like so:
 
