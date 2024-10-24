@@ -32,9 +32,4 @@ Move it out of the "PushPawn Content" folder to an appropriate folder in your ow
 Open `GA_PushPawn_Scan_Example`, expand `ScanParams` and change `TraceChannel` to `PushPawn`.
 
 ## Assign New Scan Ability
-Open your Character BP and assign it to `PushPawnScanAbility`
-
-
-# Character Setup
-
-Launch your project, then open your character blueprint.
+Open your Character Blueprint, and assign `GA_PushPawn_Scan_Example` to `PushPawnScanAbility`
