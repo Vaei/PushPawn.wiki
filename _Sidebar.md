@@ -22,4 +22,4 @@
 ## General Guides
 * [Parameters](https://github.com/Vaei/PushPawn/wiki/Parameters)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
-* [Box Collisions & More](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
+* [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
