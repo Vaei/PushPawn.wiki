@@ -55,3 +55,6 @@ Change `Minimum Latency` and `Maximum Latency` to `60` for both `Incoming Traffi
 > [!TIP]
 > If you play in editor and press `\` it will open the console, where you can type `stat net` to see your Ping
 > <br>The values we chose simulates ~150ms latency
+
+> [!TIP]
+> You can use `p.netshowcorrections` to draw visualization capsules when a de-sync occurs
