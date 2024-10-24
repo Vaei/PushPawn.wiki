@@ -2,11 +2,10 @@
 
 ![UnrealEditor-Win64-DebugGame_2024-10-22_17-46-56](https://github.com/user-attachments/assets/0f8f142e-1642-4e9c-98c1-9fafafa77997)
 
-
 > [!IMPORTANT]
 > This covers any use-case where a separate shape is used instead of the root component
-> <br>Box collisions for characters will be the most common use-case, but supports spheres and non-character Pawns too
-> <br>You can use a horizontal capsule!
+> <br>Horizontal capsule or Box collisions for characters will be the most common use-case
+> <br>Supports spheres and non-character Pawns too
 
 > [!NOTE]
 > This guide assumes you already have PushPawn setup and fully functional
@@ -14,8 +13,46 @@
 > [!TIP]
 > Available to **C++** and **Blueprint**
 
+# Extend C++ Support for Blueprint
+> [!NOTE]
+> If you are using a C++ only project, you may find it worthwhile to make a function blueprint can override
+> <br>This is entirely optional
+> <br>**This guide will assume you have done this**
+
+Add the following helper function and blueprint function:
+```cpp
+UFUNCTION(BlueprintPure, BlueprintImplementableEvent, Category=PushPawn, meta=(DisplayName="Get Pushee Collision Shape"))
+FPushPawnCollisionShapeHelper K2_GetPusheeCollisionShape() const;
+
+UFUNCTION(BlueprintPure, Category=PushPawn, meta=(DisplayName="Get Default Pushee Collision Shape"))
+FPushPawnCollisionShapeHelper K2_GetDefaultPusheeCollisionShape(EPushCollisionType OptionalShapeType = EPushCollisionType::None, USceneComponent* OptionalComponent = nullptr) const;
+```
+
+Update the function definition to return it:
+```cpp
+FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
+{
+	return K2_GetPusheeCollisionShape().ToCollisionShape();
+}
+```
+
+Implement the helper function:
+```cpp
+FPushPawnCollisionShapeHelper AMyCharacter::K2_GetDefaultPusheeCollisionShape(EPushCollisionType OptionalShapeType,
+	USceneComponent* OptionalComponent) const
+{
+	FCollisionShape Shape = UPushStatics::GetDefaultPusheeCollisionShape(this, OptionalShapeType, OptionalComponent);
+	return FPushPawnCollisionShapeHelper { Shape };
+}
+```
+
 # Add a Box
-Start by adding a `UBoxComponent` (or `USphereComponent`) to your Pawn. This should generally be parented under your root component. For the sake of this guide, it has been named `PushPawnBox`.
+Start by adding the shape component you wish to use to your Pawn:
+* BoxComponent
+* CapsuleComponent
+* SphereComponent
+
+This should generally be parented under your root component. For the sake of this guide, it is a BoxComponent named `PushPawnBox`.
 
 > [!NOTE]
 > It may be appropriate to set the PushPawnBox ObjectType to Pawn, but it does not matter
