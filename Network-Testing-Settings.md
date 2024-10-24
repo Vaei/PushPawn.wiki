@@ -23,7 +23,8 @@ Change `Minimum Latency` and `Maximum Latency` to `60` for both `Incoming Traffi
 ![UnrealEditor-Win64-DebugGame_2024-10-24_12-57-35](https://github.com/user-attachments/assets/e166d945-42e2-49f2-a2d2-a3b1472855f4)
 
 > [!TIP]
-> If you play in editor and press `\` it will open the console, where you can type `stat net` to see your Ping
+> If you play in editor and press ` it will open the console, where you can type `stat net` to see your Ping
+> <br>` is the non-shift version of `~` commonly found just above the `TAB` key
 > <br>The values we chose simulates ~150ms latency
 
 > [!TIP]
