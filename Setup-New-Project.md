@@ -16,8 +16,8 @@ TODO - This guide is NOT ready
 
 # Create Third Person Template
 
-# Note
-For purpose of this guide, the character is named `AMyCharacter`
+> [!NOTE]
+> For the purpose of this guide, the character is `AMyCharacter : public ACharacter`
 
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
 
