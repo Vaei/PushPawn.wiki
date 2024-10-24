@@ -86,7 +86,12 @@ FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
 > [!TIP]
 > For this section, you should have completed "Extend C++ Support for Blueprint"
 
+Override `Get Pushee Collision Shape`
 
+![UnrealEditor-Win64-DebugGame_2024-10-24_17-12-04](https://github.com/user-attachments/assets/8ae41770-c0f7-4379-b06c-17170e93f25f)
+
+> [!TIP]
+> Specifying the `OptionalBoxShape` is a performance boost, because it doesn't need to check the type
 
 ## Blueprint
 In your `UPusheeComponentHelper` Blueprint, override `Update Pawn Owner` and cache your character
