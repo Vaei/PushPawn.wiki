@@ -7,6 +7,7 @@
 > [!IMPORTANT]
 > The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
 > <br>If you have a project with GAS functional you don't need to do this
+> <br>PushPawn will not be relevant during this guide, we will only establish the prerequisites
 
 > [!WARNING]
 > If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
