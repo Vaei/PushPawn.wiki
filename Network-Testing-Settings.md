@@ -29,3 +29,13 @@ Change `Minimum Latency` and `Maximum Latency` to `60` for both `Incoming Traffi
 
 > [!TIP]
 > You can use `p.netshowcorrections` to draw visualization capsules when a de-sync occurs
+
+# Two-Player Testing
+When testing Push Pawn you will generally want two players.
+
+The three highlighted options are important for getting two players in the same world.
+
+![Photoshop_2024-10-24_16-18-56](https://github.com/user-attachments/assets/f2de6b46-aeca-475f-90da-953589e5b521)
+
+> [!TIP]
+> You can make an AI instead, even if they do nothing
