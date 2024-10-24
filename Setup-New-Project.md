@@ -61,6 +61,10 @@ void UMyAssetManager::StartInitialLoading()
 }
 ```
 
+Now compile and launch the editor. Open Project Settings.
+
+Filter by "Asset manager" and assign `MyAssetManager` to `Asset Manager Class`
+
 # Add Ability System Component
 `UAbilitySystemComponent` (ASC) typically goes on `APlayerState` but for this minimal example we will put it on the `ACharacter`.
 
