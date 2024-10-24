@@ -65,6 +65,9 @@ This should generally be parented under your root component. For the sake of thi
 > Change your PushPawnBox to **block** PushPawn and **ignore** all other channels
 > <br>![UnrealEditor-Win64-DebugGame_2024-10-22_17-14-08](https://github.com/user-attachments/assets/0671aa14-da1e-4648-baef-c9da65d5a40e)
 
+> [!TIP]
+> Creating collision profiles may be cleaner than directly changing the blueprint
+
 # Pushee
 > [!TIP]
 > Skip this if not implementing `IPusheeInstigator` on this Pawn, i.e. it may be a `IPusheeTarget` only
@@ -77,7 +80,7 @@ FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
 	return UPushStatics::GetDefaultPusheeCollisionShape(this, EPushCollisionType::Box, PushPawnBox);
 }
 ```
-## BP
+## Blueprint
 In your `UPusheeComponentHelper` Blueprint, override `Update Pawn Owner` and cache your character
 
 ![UnrealEditor-Win64-DebugGame_2024-10-22_16-50-23](https://github.com/user-attachments/assets/2323ec59-a3db-4411-8947-c40c6bb75028)
