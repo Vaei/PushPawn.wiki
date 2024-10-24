@@ -29,12 +29,19 @@ Add a property containing the ability you want to push others with:
 UPROPERTY(EditDefaultsOnly, Category=PushPawn)
 TSubclassOf<UGameplayAbility> PushAbilityToGrant;
 ```
+
+And a property containing the ability you want to scan for pushers with:
+```cpp
+UPROPERTY(EditDefaultsOnly, Category=PushPawn)
+TSubclassOf<UGameplayAbility> PushPawnScanAbility;
+```
 In the constructor, default to the C++ ability:
 ```cpp
 AMyCharacter::AMyCharacter()
 {
 	PushAbilityToGrant = UPushPawn_Action::StaticClass();
-	// ...
+	PushPawnScanAbility = UPushPawn_Scan::StaticClass();
+        // ...
 }
 
 ```
