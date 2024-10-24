@@ -31,7 +31,7 @@ Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
 > For the purpose of this tutorial, I shall also modify the `CharacterMesh` preset to `Ignore` the `Camera` channel
 > <br>This stops the mesh blocking the camera
 
-# Test Settings
+# Network Testing Settings
 When setting up PushPawn its important to use latency to simulate a multiplayer environment, if you are making a multiplayer game.
 
 Open the play settings like so:
