@@ -93,6 +93,9 @@ Override `Get Pushee Collision Shape`
 > [!TIP]
 > Specifying the `OptionalBoxShape` is a performance boost, because it doesn't need to check the type
 
+> [!CAUTION]
+> Specifying the wrong `OptionalShapeType` will crash the engine
+
 ## Blueprint
 In your `UPusheeComponentHelper` Blueprint, override `Update Pawn Owner` and cache your character
 
