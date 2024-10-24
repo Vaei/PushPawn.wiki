@@ -3,4 +3,4 @@
 > [!IMPORTANT]
 > PushPawn is a very active system, running in a blueprint virtual machine is expensive
 > <br>Blueprint vs C++ should be a question of your capability when making the choice
-> <br>Always use C++ if you are able to
+> <br>Always use C++ if you are capable of doing so
