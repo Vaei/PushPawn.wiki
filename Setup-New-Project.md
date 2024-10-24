@@ -8,6 +8,7 @@
 > [!TIP]
 > This guide truly starts from square zero, as if you haven't even made a project yet
 > <br>Feel free to skip ahead as needed
+> <br>You can also download the included [Example Project](https://github.com/Vaei/PushPawn/wiki/Example-Projects) which will have everything setup for you
 
 > [!CAUTION]
 > Unreal Engine **5.2** and earlier require C++ to call `UAbilitySystemGlobals::Get().InitGlobalData()`
