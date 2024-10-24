@@ -95,6 +95,7 @@ Override `Get Pushee Collision Shape`
 
 > [!CAUTION]
 > Specifying the wrong `OptionalShapeType` will crash the engine
+> <br>This is intentional, and not a bug
 
 ## Blueprint
 In your `UPusheeComponentHelper` Blueprint, override `Update Pawn Owner` and cache your character
