@@ -14,8 +14,8 @@
 * [1. Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
 * [2. PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 * [3. Network Testing Settings](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings)
-* [a. C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
-* [b. Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
+  * [a. C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
+  * [b. Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 * [4. PushPawn Setup Part II](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup-II)
 
 ## General Guides
