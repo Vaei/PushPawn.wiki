@@ -31,5 +31,17 @@ Move it out of the "PushPawn Content" folder to an appropriate folder in your ow
 
 Open `GA_PushPawn_Scan_Example`, expand `ScanParams` and change `TraceChannel` to `PushPawn`.
 
-## Assign New Scan Ability
-Open your Character Blueprint, and assign `GA_PushPawn_Scan_Example` to `PushPawnScanAbility`
+# Push Ability
+Deriving the `GA_PushPawn_Action` ability is entirely optional.
+
+For the purpose of this guide, we will derive it as `GA_PushPawn_Action_Example` for consistency with the Scan ability, but not change any properties.
+
+> [!TIP]
+> This can be derived to add further functionality or change parameters.
+
+## Assign New Abilities
+Open your Character Blueprint
+
+Assign `GA_PushPawn_Scan_Example` to `PushPawnScanAbility`
+
+Assign `GA_PushPawn_Action_Example` to `PushAbilityToGrant`
