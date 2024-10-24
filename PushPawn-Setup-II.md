@@ -11,6 +11,7 @@
 Open your content browser, if you can see "Plugins" folder then move onto the next step.
 
 In the far right corner click "Settings" and then enable "Show Plugin Content"
+
 ![UnrealEditor-Win64-DebugGame_2024-10-24_16-01-55](https://github.com/user-attachments/assets/80def6d2-a904-4dae-9bd2-1b058a03d3e5)
 
 Now you should see the "Plugins" folder and can also select the "PushPawn Content" folder.
@@ -20,6 +21,18 @@ Now you should see the "Plugins" folder and can also select the "PushPawn Conten
 > <br>Back in the "Settings" menu, also enable "Show Engine Content", and now "PushPawn Content" should show appropriately under "Plugins"
 
 # Scan Ability
+You have a choice to make, you can either modify `GA_PushPawn_Scan` directly, and ensure that you will have to discard your changes any time you update PushPawn, or you can take the _highly recommended_ step and subclass it. This guide assumes you will subclass it.
+
+Right-Click on `GA_PushPawn_Scan` and select "Create Child Blueprint Class". Rename it what you like. I will name it `GA_PushPawn_Scan_Example`.
+
+![UnrealEditor-Win64-DebugGame_2024-10-24_16-04-45](https://github.com/user-attachments/assets/cc521ec7-0d2f-44ec-8620-4ccd6ac9550a)
+
+Move it out of the "PushPawn Content" folder to an appropriate folder in your own project.
+
+Open `GA_PushPawn_Scan_Example`, expand `ScanParams` and change `TraceChannel` to `PushPawn`.
+
+## Assign New Scan Ability
+Open your Character BP and assign it to `PushPawnScanAbility`
 
 
 # Character Setup
