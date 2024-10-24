@@ -16,7 +16,7 @@ TODO - This guide is NOT ready
 
 # Create Third Person Template
 
-# Preface
+# Note
 For purpose of this guide, the character is named `AMyCharacter`
 
 ## THIS EXISTS FOR LEGACY PURPOSES ONLY AND WILL BE REPLACED
