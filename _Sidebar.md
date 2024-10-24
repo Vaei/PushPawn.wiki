@@ -11,12 +11,12 @@
 * [Debugging](https://github.com/Vaei/PushPawn/wiki/Debugging)
 
 ## Setup Guides
-* [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
-* [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
-* [Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
-* [C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
+* [1. Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
+* [2. PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
+* [3. Network Testing Settings](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings)
+* [a. C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
+* [b. Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 
 ## General Guides
-* [Network Testing Settings](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 * [Box Collisions & More](https://github.com/Vaei/PushPawn/wiki/Box-Collisions)
