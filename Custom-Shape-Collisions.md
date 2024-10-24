@@ -17,7 +17,6 @@
 > [!NOTE]
 > If you are using a C++ only project, you may find it worthwhile to make a function blueprint can override
 > <br>This is entirely optional
-> <br>**This guide will assume you have done this**
 
 Add the following helper function and blueprint function:
 ```cpp
@@ -73,6 +72,8 @@ This should generally be parented under your root component. For the sake of thi
 > Skip this if not implementing `IPusheeInstigator` on this Pawn, i.e. it may be a `IPusheeTarget` only
 
 ## C++
+> [!TIP]
+> If you completed "Extend C++ Support for Blueprint" then go to "C++ with Blueprint Support"
 Override `GetPusheeCollisionShape`:
 ```cpp
 FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
@@ -80,6 +81,13 @@ FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
 	return UPushStatics::GetDefaultPusheeCollisionShape(this, EPushCollisionType::Box, PushPawnBox);
 }
 ```
+
+## C++ with Blueprint Support
+> [!TIP]
+> For this section, you should have completed "Extend C++ Support for Blueprint"
+
+
+
 ## Blueprint
 In your `UPusheeComponentHelper` Blueprint, override `Update Pawn Owner` and cache your character
 
