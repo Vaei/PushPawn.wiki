@@ -29,6 +29,18 @@ Add a property containing the ability you want to push others with:
 UPROPERTY(EditDefaultsOnly, Category=PushPawn)
 TSubclassOf<UGameplayAbility> PushAbilityToGrant;
 ```
+In the constructor, default to the C++ ability:
+```cpp
+AMyCharacter::AMyCharacter()
+{
+	PushAbilityToGrant = UPushPawn_Action::StaticClass();
+	// ...
+}
+
+```
+> [!TIP]
+> This can later be changed to your derived ability
+
 Example function for testing if we can be pushed, or push. Most projects will implement this in some manner:
 ```cpp
 bool IsDead() const { return false; }
