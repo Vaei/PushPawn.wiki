@@ -45,3 +45,9 @@ Open your Character Blueprint
 Assign `GA_PushPawn_Scan_Example` to `PushPawnScanAbility`
 
 Assign `GA_PushPawn_Action_Example` to `PushAbilityToGrant`
+
+# SUCCESS
+You're all done! Try it out.
+
+> [!TIP]
+> And see the next guide if it doesn't work...
