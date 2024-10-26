@@ -8,7 +8,6 @@
 
 1. Create a "Plugins" folder in the project root folder
 1. Clone using `git clone https://github.com/Vaei/PushPawn.git`.
-  * Due to the use of Git LFS, do not download a zip or your content will be missing. You must clone if you want the content!
 1. Compile your project
 
 # Trace Channel
