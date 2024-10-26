@@ -2,7 +2,7 @@
 
 # Game Flow
 
-![firefox_2024-10-26_21-50-35](https://github.com/user-attachments/assets/a23c3855-7c75-47d1-b56c-2af0d89150f9)
+![firefox_2024-10-27_06-17-07](https://github.com/user-attachments/assets/f072d45a-ba1a-45eb-b2a4-c08569952a6d)
 
 # Abilities
 
