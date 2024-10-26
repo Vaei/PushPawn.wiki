@@ -10,6 +10,11 @@
 1. Clone using `git clone https://github.com/Vaei/PushPawn.git`.
 1. Compile your project
 
+> [!WARNING]
+> ***Due to the use of Git LFS, do not download a zip or your content will be missing***
+> <br>You will need to clone this via `git clone https://github.com/Vaei/PushPawn.git` if you want the content
+> <br>Using C++ only is viable
+
 # Trace Channel
 Open Project Settings: Edit ➜ Project Settings
 
