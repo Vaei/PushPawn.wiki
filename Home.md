@@ -50,3 +50,7 @@ Held by the Pusher and is given via `GiveAbility` to the Pushee to apply a force
 > <br>You could play a root motion animation when pushed back instead
 > <br>Or, simply change the strength or duration of the push
 > <br>Or, change other settings to get the behaviour you desire.
+
+## Game Flow
+
+![firefox_2024-10-26_21-45-57](https://github.com/user-attachments/assets/cd3b710e-aaa2-40e9-b19d-9f4b979f1682)
