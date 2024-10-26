@@ -1,7 +1,8 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> This section TODO
+> This section involves setting up the abilities
+> <br>The final step!
 
 > [!NOTE]
 > If you were to PIE now, PushPawn would run if setup correctly
