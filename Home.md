@@ -1,10 +1,10 @@
-# Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
+# <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-## Game Flow
+# Game Flow
 
 ![firefox_2024-10-26_21-50-35](https://github.com/user-attachments/assets/a23c3855-7c75-47d1-b56c-2af0d89150f9)
 
-## Terminology
+# Terminology
 > [!IMPORTANT]
 > ***Wrap your head around this first:***
 > <br>`My Pawn` scans for `Other Pawns`, then `My Pawn` requests the `Other Pawn` to push away `My Pawn`
@@ -12,15 +12,15 @@
 > [!TIP]
 > Think of it as walking up to someone and asking them to push you! :smiling_imp:
 
-### AICharacter
+## AICharacter
 An AI controlled `ACharacter` (possesed by `AAIController`)
 
 Typically represents an NPC.
 
-### PlayerCharacter
+## PlayerCharacter
 A player controlled `ACharacter` (possesed by `APlayerController`)
 
-### Pushee
+## Pushee
 This is the Pawn that is getting pushed by another Pawn. Implementing `IPusheeInstigator`.
 
 This Pawn is the ability Instigator.
@@ -29,18 +29,18 @@ This Pawn searches for anyone who can push them (known as the Pusher). The Pushe
 
 This means that unique characters can have character-specific functionality with unique behaviour, instead of a single universal method for pushing back
 
-### Pusher
+## Pusher
 This is the Pawn that is pushing the other player. Implementing `IPusherTarget`.
 
-## Abilities
+# Abilities
 
-### PushPawn_Scan
+## PushPawn_Scan
 Held by the Pushee and used to find nearby Pushers.
 
 > [!TIP]
 > Make sure to change the TraceChannel at minimum!
 
-### PushPawn_Action
+## PushPawn_Action
 Held by the Pusher and is given via `GiveAbility` to the Pushee to apply a force to them.
 
 > [!TIP]
