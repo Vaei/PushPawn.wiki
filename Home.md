@@ -54,3 +54,22 @@ Held by the Pusher and is given via `GiveAbility` to the Pushee to apply a force
 > <br>You could play a root motion animation when pushed back instead
 > <br>Or, simply change the strength or duration of the push
 > <br>Or, change other settings to get the behaviour you desire.
+
+# Ability Tasks
+## AbilityTask_PushPawnScan
+
+*Activated by PushPawn_Scan*
+
+Scans for nearby Pawns, updates their Push options when found, then tells PushPawn_Scan ability to triggers the PushPawn_Action ability.
+
+Intermittently activates a Wait Net Sync task. This re-syncs us so we don't start to de-sync, eventually severely.
+
+## AbilityTask_GrantPushAbility
+
+Scans for nearby Pawns, queries their push options and grants the push ability that is activated after being found by the AbilityTask_PushPawnScan
+
+## AbilityTask_PushPawnForce
+
+Simplified lightweight non-replicating non-ticking version of `UAbilityTask_ApplyRootMotionConstantForce`
+
+Suitable handling for PushPawn, ensures that OnFinish always calls so that the PushPawn_Action ability always calls EndAbility.
