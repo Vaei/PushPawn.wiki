@@ -32,13 +32,9 @@ Held by the Pusher and is given via `GiveAbility` to the Pushee to apply a force
 
 *Activated by PushPawn_Scan*
 
-Scans for nearby Pawns, updates their Push options when found, then tells PushPawn_Scan ability to triggers the PushPawn_Action ability.
+Scans for nearby Pawns. If found, updates their Push Options. Grants the PushPawn_Action ability. Triggers the ability.
 
 Intermittently activates a Wait Net Sync task. This re-syncs us so we don't start to de-sync, eventually severely.
-
-## AbilityTask_GrantPushAbility
-
-Scans for nearby Pawns, queries their push options and grants the push ability that is activated after being found by the AbilityTask_PushPawnScan
 
 ## AbilityTask_PushPawnForce
 
