@@ -13,7 +13,7 @@
 > [!WARNING]
 > ***Due to the use of Git LFS, do not download a zip or your content will be missing***
 > <br>You will need to clone this via `git clone https://github.com/Vaei/PushPawn.git` if you want the content
-> <br>Using C++ only is viable
+> <br>You can use C++ only, but the curves will be missing
 
 # Trace Channel
 Open Project Settings: Edit ➜ Project Settings
