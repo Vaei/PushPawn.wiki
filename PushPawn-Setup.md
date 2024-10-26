@@ -5,7 +5,11 @@
 > <br>Ensure you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
 
 # Install PushPawn
-TODO
+
+1. Create a "Plugins" folder in the project root folder
+1. Clone using `git clone https://github.com/Vaei/PushPawn.git`.
+  * Due to the use of Git LFS, do not download a zip or your content will be missing. You must clone if you want the content!
+1. Compile your project
 
 # Trace Channel
 Open Project Settings: Edit ➜ Project Settings
