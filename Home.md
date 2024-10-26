@@ -2,7 +2,7 @@
 
 ## Game Flow
 
-![firefox_2024-10-26_21-45-57](https://github.com/user-attachments/assets/cd3b710e-aaa2-40e9-b19d-9f4b979f1682)
+![firefox_2024-10-26_21-50-35](https://github.com/user-attachments/assets/a23c3855-7c75-47d1-b56c-2af0d89150f9)
 
 ## Terminology
 > [!IMPORTANT]
