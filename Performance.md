@@ -40,6 +40,11 @@ Push Pawn implements `TRACE_CPUPROFILER_EVENT_SCOPE()` where appropriate, so you
 > The scan ability keeps the `UAbilitySystemComponent` ticking at all times due to it's `WaitForPushTargets` task
 > <br>You should pause or resume the scanning based on significance and other such factors using using `IPusheeInstigator::GetPushPawnScanPausedDelegate()`
 
+> [!CAUTION]
+> Even when you pause the scanning, task iteration occurs, and with significant character counts there can be significant task counts
+> <br>In this case, it is recommended that you remove the `PushPawn_Scan` ability from dormant characters, and then give the ability back when they wake
+> <br>This will depend on your own project and own use-case
+
 There is no need to search for nearby characters if:
  * We're an AI-Controlled Character and no players are aware of us at all
  * No one is close enough to collide within thresholds defined by potential latency and movement capabilities
