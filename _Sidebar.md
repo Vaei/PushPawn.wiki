@@ -24,3 +24,6 @@
 * [Parameters](https://github.com/Vaei/PushPawn/wiki/Parameters)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
+
+## Misc. Guides
+* [Idle Priority Setup](https://github.com/Vaei/PushPawn/wiki/Idle-Priority-Setup)
