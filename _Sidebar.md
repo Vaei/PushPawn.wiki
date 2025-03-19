@@ -22,7 +22,7 @@
 
 ## General Guides
 * [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters)
-* [Custom Action Functionality]https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
+* [Custom Action Functionality](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
 
 ## Advanced Guides
