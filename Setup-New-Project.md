@@ -14,7 +14,9 @@
 
 # Create Third Person Template
 
-Create a Third Person Template then [install the PushPawn plugin](https://github.com/Vaei/PushPawn/wiki/How-to-Use#installation)
+Create a Third Person Template
+
+[Install the PushPawn plugin](https://github.com/Vaei/PushPawn/wiki/How-to-Use#installation)
 
 # Init Ability System
 > [!WARNING]
