@@ -6,7 +6,6 @@
 
 > [!NOTE]
 > For accessibility this guide starts from the [Blueprint Third Person Setup](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
-> <br>If working in C++ do it there instead! It is MUCH cleaner
 
 # Bindings
 
