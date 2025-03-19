@@ -34,6 +34,8 @@ Open your derived `UPusheeComponent`
 > [!TIP]
 > We modify the Pushee not the Pusher here, although both could contain this logic
 
+Override 
+
 Override `IsPushable()` to determine if we should be pushed based on our Acceleration
 
 > [!TIP]
