@@ -41,8 +41,7 @@ Create a Third Person Template.
 > <br>**5.3+** should skip this step
 
 > [!TIP]
-> If using BP you cannot do this
-> <br>A plugin such as [GASCompanion](https://www.fab.com/listings/72e2bc50-658e-43cd-bd40-535f46d2f113) is likely required
+> If using BP you cannot do this - A plugin such as [GASCompanion](https://www.fab.com/listings/72e2bc50-658e-43cd-bd40-535f46d2f113) is likely required
 
 Create an asset manager class `UMyAssetManager : public UAssetManager`
 
