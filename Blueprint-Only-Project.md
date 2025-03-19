@@ -86,6 +86,6 @@ In our character blueprint, override the `Possessed()` and `UnPossessed()` funct
 
 # Testing
 
-You can Play-in-Editor and it should now work!
+You can Play-in-Editor and it should now work! Run into another Pawn and watch as you push each other away.
 
 If not, carry on to the [Troubleshooting](https://github.com/Vaei/PushPawn/wiki/Troubleshooting) section.
