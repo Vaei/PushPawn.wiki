@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!TIP]
-> PushPawn handles ability activation itself - all you have to do is give the scan ability and it handles the rest
+> PushPawn handles ability activation itself - give the scan ability and it handles the rest
 
 > [!NOTE]
 > So long as you don't specifically error/assert/check for non-base class ability then this is always the case
