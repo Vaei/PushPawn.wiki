@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> You must have completed [this setup here](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings) before continuing
+> You must have completed [Network Testing Settings](https://github.com/Vaei/PushPawn/wiki/Network-Testing-Settings) before continuing
 
 # Nothing happens
 
