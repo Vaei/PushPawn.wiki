@@ -31,7 +31,11 @@ Open the your new pusher component and override `UpdatePawnOwner()`:
 > [!NOTE]
 > Make sure to cast to your own character! _or Pawn_
 
-Open your character blueprint and add a `UGameplayAbility` class variable:
+Open your character blueprint and add your new components:
+
+![image](https://github.com/user-attachments/assets/69f727d2-31c0-4e08-bb16-5dfa7354ecf6)
+
+Add a `UGameplayAbility` class variable:
 
 ![image](https://github.com/user-attachments/assets/de63a3c9-54b7-4c83-9f7e-fbcd01bde717)
 
