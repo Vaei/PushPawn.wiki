@@ -23,7 +23,7 @@ A green capsule is normal when not overlapping another pawn, but if it isn't cha
 
 Ensure you correctly setup the collision settings.
 
-Ensure you assigned the PushPawn `Trace Channel` to your derived scan ability.
+Ensure you assigned the `PushPawn` `Trace Channel` to your derived scan ability.
 
 ## Red Capsule
 This means that the scan is occurring and correctly detecting pawns, but they are not being pushed.
