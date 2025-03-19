@@ -7,7 +7,7 @@
 > So long as you don't specifically error/assert/check for non-base class ability then this is always the case
 > <br>Applies to LyraShooter in particular
 
-LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in Push Pawn cannot do, as Push Pawn is a plugin. This is reasonably common practice beyond LyraShooter.
+LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in Push Pawn cannot do, as PushPawn is a plugin. This is reasonably common practice beyond LyraShooter.
 
 ## Easy Difficulty
 > [!TIP]
