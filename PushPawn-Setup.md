@@ -4,16 +4,6 @@
 > Here we do the prerequisite setup to prepare for PushPawn
 > <br>Ensure you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project)
 
-# Install PushPawn
-
-1. Create a "Plugins" folder in the project root folder
-1. Clone using `git clone https://github.com/Vaei/PushPawn.git`.
-1. Compile your project
-
-> [!WARNING]
-> ***Due to the use of Git LFS, do not download a zip or your content will be missing***
-> <br>You will need to clone this via `git clone https://github.com/Vaei/PushPawn.git`
-
 # Trace Channel
 Open Project Settings: Edit ➜ Project Settings
 
@@ -24,16 +14,15 @@ Add a New Trace Channel named `PushPawn`, set the `Default Response` to `Ignore`
 > [!WARNING]
 > Ensure you add a `Trace Channel` and don't accidentally add an `Object Channel` instead
 
+![UnrealEditor_2025-03-19_18-19-38](https://github.com/user-attachments/assets/5631a590-ff88-4e88-adf1-059eb8d2a94e)
+
 Expand the `Preset` category and double click the `Pawn` preset to change settings.
 
 Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
+
+![UnrealEditor_2025-03-19_18-21-51](https://github.com/user-attachments/assets/a7cdf9e3-b8a8-4800-92f2-5c61dc308dc6)
 
 > [!IMPORTANT]
 > This setting expects all Pawns to use PushPawn
 > <br>Otherwise, you may want to change these settings on the Character's Collision Capsule instead
 > <br>Or, add an additional preset for them to use
-
-## Optional Camera Channel
-> [!TIP]
-> For the purpose of this tutorial, I will also modify the `Pawn` and `CharacterMesh` presets to `Ignore` the `Camera` channel
-> <br>This stops the mesh blocking the camera
