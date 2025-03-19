@@ -14,6 +14,8 @@
 
 Create a gameplay ability derived from `GA_PushPawn_Scan`
 
+For this guide we will call it `GA_DemoPushPawn_Scan`
+
 ![image](https://github.com/user-attachments/assets/68f21341-9969-44e4-b707-fbf80bc9fa64)
 
 Set the `TraceChannel` to `PushPawn`
@@ -68,7 +70,9 @@ Open your character blueprint and duplicate the `PushAction` variable you recent
 
 ![image](https://github.com/user-attachments/assets/5ef75042-e3ff-46a0-b8ec-9b0913cdb6bc)
 
-Assign the Default Value as the ability you created derived from `GA_PushPawn_Scan`
+Assign the Default Value as the ability you created derived from `GA_PushPawn_Scan` that this guide called `GA_DemoPushPawn_Scan`:
+
+![image](https://github.com/user-attachments/assets/4a9d5eca-031f-4c5e-ae37-36944800d669)
 
 In our character blueprint, override the `Possessed()` and `UnPossessed()` functions and handle the granting and removal of ability as follows:
 
