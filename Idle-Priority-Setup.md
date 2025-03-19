@@ -29,3 +29,12 @@ Bind to `OnCharacterMovementUpdated` to cache the last time we moved with actual
 > [!NOTE]
 > C++ users may find the use of components unfamiliar here - they are substitutes for the `IPusheeInstigator` and `IPusherTarget` interfaces
 
+Open your derived `UPusheeComponent`
+
+> [!TIP]
+> We modify the Pushee not the Pusher here, although both could contain this logic
+
+Override `IsPushable()` to determine if we should be pushed based on our Acceleration
+
+> [!TIP]
+> Once again, you can experiment with factoring velocity here also
