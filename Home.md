@@ -1,8 +1,5 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-# Game Flow
-
-![firefox_2024-10-27_06-23-53](https://github.com/user-attachments/assets/123a052a-396e-4544-aff3-de0a4057934c)
 
 # Abilities
 
@@ -41,3 +38,7 @@ Intermittently activates a Wait Net Sync task. This re-syncs us so we don't star
 Simplified lightweight non-replicating non-ticking version of `UAbilityTask_ApplyRootMotionConstantForce`
 
 Suitable handling for PushPawn, ensures that OnFinish always calls so that the PushPawn_Action ability always calls EndAbility.
+
+# Structure
+
+![firefox_2024-10-27_06-23-53](https://github.com/user-attachments/assets/123a052a-396e-4544-aff3-de0a4057934c)
