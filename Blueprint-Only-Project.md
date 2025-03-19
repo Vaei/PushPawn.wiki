@@ -30,13 +30,15 @@ When the interface is not found, it will look for the components `UPusheeCompone
 
 ## Component Setup
 
-There is a content derived version of `UPusheeComponent` containing a lot of blueprint boiler-plate that should be used: `PushPawn/Blueprints/BP_PusheeComponent`
+There are content derived versions of `UPusheeComponent` and `UPusherComponent` containing a lot of blueprint boiler-plate that should be used.
 
-There is no content derived version of `UPusherComponent` because there is no blueprint boiler-plate.
+`UPusheeComponent`: `PushPawn/Blueprints/BP_PusheeComponent`
 
-Subclass both `BP_PusheeComponent` and `UPusherComponent` into your project.
+`UPusherComponent`: `PushPawn/Blueprints/BP_PusherComponent`
 
-Open the your new pusher component and override `UpdatePawnOwner()`:
+Subclass both of these into your project.
+
+Open the your new derived `UPusherComponent` and override `UpdatePawnOwner()`:
 
 ![image](https://github.com/user-attachments/assets/ea733bec-fee9-49e5-9e69-8b3465b19447)
 
