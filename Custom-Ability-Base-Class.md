@@ -1,10 +1,11 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!TIP]
-> So long as you don't specifically error/assert/check for non-base class ability, PushPawn handles ability activation itself, all you really have to do is give the scan ability and it handles the rest
+> PushPawn handles ability activation itself - all you have to do is give the scan ability and it handles the rest
 
 > [!NOTE]
-> Applies to LyraShooter in particular
+> So long as you don't specifically error/assert/check for non-base class ability then this is always the case
+> <br>Applies to LyraShooter in particular
 
 LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in Push Pawn cannot do, as Push Pawn is a plugin. This is reasonably common practice beyond LyraShooter.
 
