@@ -7,7 +7,7 @@
 
 > [!TIP]
 > However, this could likely be rebuilt with ease in earlier engine versions.
-> <br>If you're C++ only, then the only asset you will need is `CV_PushPawn_VelocityToStrength`.
+> <br>If you're C++ only, then the only asset you will need are the curve assets
 
 > [!WARNING]  
 > Earlier versions have not been tested
