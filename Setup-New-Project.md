@@ -1,12 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
-> <br>If you have a project with GAS functional you don't need to do this
-
-> [!TIP]
-> This guide truly starts from square zero, as if you haven't even made a project yet
-> <br>Feel free to skip ahead as needed
+> The goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
 
 # C++ vs Blueprint
 
@@ -19,10 +14,7 @@
 
 # Create Third Person Template
 
-Create a Third Person Template.
-
-> [!NOTE]
-> For the purpose of this guide, the character is `AMyCharacter : public ACharacter`
+Create a Third Person Template then [install the PushPawn plugin](https://github.com/Vaei/PushPawn/wiki/How-to-Use#installation)
 
 # Init Ability System
 > [!WARNING]
@@ -72,11 +64,20 @@ Open your character blueprint and add the AbilitySystem
 > C++ users should add this in C++ and implement the `IAbilitySystemInterface`
 > <br>Then override `GetAbilitySystemComponent()` to return your ASC
 
+# Add PushPawn Trace Channel
 
+Edit ➜ Project Settings ➜ Collision ➜ New Trace Channel...
 
+Add PushPawn as a Trace Channel with Default Response set to `Ignore`
 
+Modify the `Pawn` profile to `Ignore` `Pawn` and `Block` `PushPawn`
 
+> [!WARNING]
+> Do not accidentally add this as an object channel
 
+![UnrealEditor_2025-03-19_18-19-38](https://github.com/user-attachments/assets/ef475a7b-eec8-4436-bab6-993d4ba11471)
+
+![UnrealEditor_2025-03-19_18-21-51](https://github.com/user-attachments/assets/49b6682a-5bb3-4c2e-a962-7bfa8fa2bbf6)
 
 
 
