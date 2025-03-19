@@ -10,8 +10,6 @@
 
 # Bindings
 
-Bind to `OnCharacterMovementUpdated` to cache the last time we moved with actual input (Acceleration)
-
 > [!NOTE]
 > We use acceleration instead of velocity because tracking intentional player-driven movement is more meaningful here
 > <br>You're free to experiment with using velocity instead!
@@ -22,7 +20,15 @@ Bind to `OnCharacterMovementUpdated` to cache the last time we moved with actual
 > [!TIP]
 > Acceleration is net predicted unlike our actual input, so this updates the same on server and local client alike
 
-![image](https://github.com/user-attachments/assets/63acbe03-4ed1-4b1a-b284-1522a05fc49a)
+Optionally add `UseIdlePrioritySystem` bool toggle but don't forget to set it to `true` for testing!
+
+Add `LastMoveTime` float to track when we last moved. Replicate it to `Simulated Only`.
+
+![UnrealEditor-Win64-DebugGame_2025-03-19_20-08-42](https://github.com/user-attachments/assets/2ce376a6-9023-4639-8328-b8b34839706c)
+
+Bind to `OnCharacterMovementUpdated` to cache the last time we moved with actual input (Acceleration)
+
+![image](https://github.com/user-attachments/assets/63aa1a42-1f3b-49df-a6b4-9a69645664f5)
 
 # Implementation
 
@@ -64,3 +70,8 @@ Override `IsPushable()` to prevent being pushed while we have acceleration:
 > [!TIP]
 > If you Play-in-Editor now you will see you can push another Pawn by running through them without getting pushed yourself
 
+Override `CanBePushedBy()`:
+
+![UnrealEditor-Win64-DebugGame_2025-03-19_20-10-31](https://github.com/user-attachments/assets/3c73e6f0-9d08-462e-80ba-2e0ea0903cee)
+
+***FINISHED***
