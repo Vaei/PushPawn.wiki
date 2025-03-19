@@ -21,7 +21,7 @@
 * [Troubleshooting](https://github.com/Vaei/PushPawn/wiki/Troubleshooting)
 
 ## General Guides
-* [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Parameters)
+* [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
 
