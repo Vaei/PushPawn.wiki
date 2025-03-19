@@ -5,6 +5,7 @@
 
 ## Push Pawn
 * [Overview](https://github.com/Vaei/PushPawn/wiki/)
+* [How to Use](https://github.com/Vaei/PushPawn/wiki/How-to-Use)
 * [Terminology](https://github.com/Vaei/PushPawn/wiki/Terminology)
 * [Requirements](https://github.com/Vaei/PushPawn/wiki/Requirements)
 * [Limitations](https://github.com/Vaei/PushPawn/wiki/Limitations)
