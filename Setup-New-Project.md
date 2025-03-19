@@ -3,20 +3,10 @@
 > [!IMPORTANT]
 > The ultimate goal of this guide is to leave you with a ThirdPersonTemplate that is GAS ready
 > <br>If you have a project with GAS functional you don't need to do this
-> <br>PushPawn will not be relevant during this guide, we will only establish the prerequisites
 
 > [!TIP]
 > This guide truly starts from square zero, as if you haven't even made a project yet
 > <br>Feel free to skip ahead as needed
-
-> [!CAUTION]
-> Unreal Engine **5.2** and earlier require C++ to call `UAbilitySystemGlobals::Get().InitGlobalData()`
-> <br>This means you either need a plugin that performs this for you in your blueprint only project
-> <br>Or, you will need to make a C++ project
-> <br>From **5.3** onwards, this is done for you by the engine itself
-
-> [!WARNING]
-> If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
 # C++ vs Blueprint
 
