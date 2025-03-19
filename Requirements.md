@@ -3,7 +3,7 @@
 ## Minimum Engine Version
 
 > [!Important]
-> PushPawn was built on UE5.2
+> PushPawn was built on UE5.3
 
 > [!TIP]
 > However, this could likely be rebuilt with ease in earlier engine versions.
