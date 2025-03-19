@@ -32,7 +32,7 @@ Run this console command: `p.PushPawn.Action.Debug.Draw 1`
 
 When overlapping it should now draw magenta directional arrows showing the push direction.
 
-### Velocity to Strentch
+### Velocity to Strength
 
 Rather than not being pushed, its possible that they are being pushed but it is so minor that we can't see it. This occurs if there is no `VelocityToStrengthCurve` assigned to your ability, in which case it only uses the `StrengthScalar`.
 
