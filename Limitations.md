@@ -10,4 +10,4 @@ For most use-cases sending this data would be an unnecessary bandwidth cost. The
 It should be possible to add this. At minimum, you will need to add the shape dimensions to `FPushOption` through `IPusheeInstigator::GatherPushOptions`. More work will be required.
 
 > [!WARNING]
-> This has not been tested nor attempted in any manner
+> This has not been tested nor attempted in any manner, this is only theory
