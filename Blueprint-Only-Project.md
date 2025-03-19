@@ -37,6 +37,13 @@ Open up your character blueprint and add a `UGameplayAbility` class variable:
 
 ![image](https://github.com/user-attachments/assets/46c63f79-0683-4a61-a1a6-7b0312d1019a)
 
+Assign the Default Value as `GA_PushPawn_Action`
+
+> [!TIP]
+> Even though we are using Blueprint we can still benefit from this included C++ based action if we don't need to change the behaviour in blueprint
+
+![image](https://github.com/user-attachments/assets/bf197bb2-d309-4e39-961e-58dc003b958f)
+
 Back in your pusher component override `GetPushAbility()`:
 
 ![image](https://github.com/user-attachments/assets/80e8acbd-e025-458d-97d6-54ed4a96339c)
