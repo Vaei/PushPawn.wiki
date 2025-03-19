@@ -83,3 +83,9 @@ In our character blueprint, override the `Possessed()` and `UnPossessed()` funct
 > [!CAUTION]
 > Never attempt to activate this ability yourself
 > <br>PushPawn handles this internally for you
+
+# Testing
+
+You can Play-in-Editor and it should now work!
+
+If not, carry on to the [Troubleshooting](https://github.com/Vaei/PushPawn/wiki/Troubleshooting) section.
