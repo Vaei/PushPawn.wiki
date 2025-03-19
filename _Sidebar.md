@@ -1,7 +1,6 @@
 # Navigation
 
 * [Change Log](https://github.com/Vaei/PushPawn?tab=readme-ov-file#changelog)
-* [Example Projects](https://github.com/Vaei/PushPawn/wiki/Example-Projects)
 
 ## Push Pawn
 * [Overview](https://github.com/Vaei/PushPawn/wiki/)
