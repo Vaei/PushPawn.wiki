@@ -31,7 +31,7 @@ Open the your new pusher component and override `UpdatePawnOwner()`:
 > [!NOTE]
 > Make sure to cast to your own character! _or Pawn_
 
-Open up your character blueprint and add a `UGameplayAbility` class variable:
+Open your character blueprint and add a `UGameplayAbility` class variable:
 
 ![image](https://github.com/user-attachments/assets/de63a3c9-54b7-4c83-9f7e-fbcd01bde717)
 
@@ -47,3 +47,19 @@ Assign the Default Value as `GA_PushPawn_Action`
 Back in your pusher component override `GetPushAbility()`:
 
 ![image](https://github.com/user-attachments/assets/80e8acbd-e025-458d-97d6-54ed4a96339c)
+
+# Ability Setup
+
+Open your character blueprint and duplicate the `PushAction` variable you recently created, name this `PushScan`.
+
+![image](https://github.com/user-attachments/assets/5ef75042-e3ff-46a0-b8ec-9b0913cdb6bc)
+
+Assign the Default Value as `GA_PushPawn_Scan`
+
+In our character blueprint, override the `Possessed()` and `UnPossessed()` functions and handle the granting and removal of ability as follows:
+
+![image](https://github.com/user-attachments/assets/35c7ff16-0412-4d40-a4d4-2e8c6f1a65bf)
+
+> [!CAUTION]
+> Never attempt to activate this ability yourself
+> <br>PushPawn handles this internally for you
