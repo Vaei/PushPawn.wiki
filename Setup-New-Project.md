@@ -19,15 +19,14 @@
 > [!WARNING]
 > If you are a blueprint only user and are using a plugin for GAS support then you might already be ready
 
-
-TODO - This guide is NOT ready
-
 # C++ vs Blueprint
 
 > [!IMPORTANT]
 > PushPawn is a very active system, running in a blueprint virtual machine is expensive
 > <br>Blueprint vs C++ should be a question of your capability when making the choice
-> <br>Always use C++ if you are capable of doing so
+
+> [!TIP]
+> Always use C++ if you are capable of doing so
 
 # Create Third Person Template
 
@@ -40,6 +39,10 @@ Create a Third Person Template.
 > [!WARNING]
 > Unreal Engine **5.2** and earlier _only_
 > <br>**5.3+** should skip this step
+
+> [!TIP]
+> If using BP you cannot do this
+> <br>A plugin such as [GASCompanion](https://www.fab.com/listings/72e2bc50-658e-43cd-bd40-535f46d2f113) is likely required
 
 Create an asset manager class `UMyAssetManager : public UAssetManager`
 
