@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> When setting up PushPawn we should add latency to simulate a multiplayer environment closer to real-world
+> We will add latency to simulate a real-world multiplayer environment
 > <br>This guide will simulate **~150ms** latency
 
 Open the play settings like so:
