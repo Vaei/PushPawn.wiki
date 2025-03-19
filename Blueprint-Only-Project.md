@@ -10,6 +10,16 @@
 > [!IMPORTANT]
 > It is expected you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project) and [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 
+# Ability Creation
+
+Create a gameplay ability derived from `GA_PushPawn_Scan`
+
+![image](https://github.com/user-attachments/assets/68f21341-9969-44e4-b707-fbf80bc9fa64)
+
+Set the `TraceChannel` to `PushPawn`
+
+![image](https://github.com/user-attachments/assets/bb60607f-ae35-475d-a041-1ac6cba90cd4)
+
 # Helper Components
 
 PushPawn typically operates through interfaces `IPusheeInstigator` and `IPusherTarget` but this is only available to C++.
@@ -58,7 +68,7 @@ Open your character blueprint and duplicate the `PushAction` variable you recent
 
 ![image](https://github.com/user-attachments/assets/5ef75042-e3ff-46a0-b8ec-9b0913cdb6bc)
 
-Assign the Default Value as `GA_PushPawn_Scan`
+Assign the Default Value as the ability you created derived from `GA_PushPawn_Scan`
 
 In our character blueprint, override the `Possessed()` and `UnPossessed()` functions and handle the granting and removal of ability as follows:
 
