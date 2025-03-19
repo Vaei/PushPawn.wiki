@@ -9,3 +9,34 @@
 
 > [!IMPORTANT]
 > It is expected you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project) and [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
+
+# Helper Components
+
+PushPawn typically operates through interfaces `IPusheeInstigator` and `IPusherTarget` but this is only available to C++.
+
+When the interface is not found, it will look for the components `UPusheeComponent` and `UPusherComponent` which both have derived blueprint implementations available. These are mandatory for blueprint implementations.
+
+## Component Setup
+
+There is a content derived version of `UPusheeComponent` containing a lot of blueprint boiler-plate that should be used: `PushPawn/Blueprints/BP_PusheeComponent`
+
+There is no content derived version of `UPusherComponent` because there is no blueprint boiler-plate.
+
+Subclass both `BP_PusheeComponent` and `UPusherComponent` into your project.
+
+Open the your new pusher component and override `UpdatePawnOwner()`:
+
+![image](https://github.com/user-attachments/assets/ea733bec-fee9-49e5-9e69-8b3465b19447)
+
+> [!NOTE]
+> Make sure to cast to your own character! _or Pawn_
+
+Open up your character blueprint and add a `UGameplayAbility` class variable:
+
+![image](https://github.com/user-attachments/assets/de63a3c9-54b7-4c83-9f7e-fbcd01bde717)
+
+![image](https://github.com/user-attachments/assets/46c63f79-0683-4a61-a1a6-7b0312d1019a)
+
+Back in your pusher component override `GetPushAbility()`:
+
+![image](https://github.com/user-attachments/assets/80e8acbd-e025-458d-97d6-54ed4a96339c)
