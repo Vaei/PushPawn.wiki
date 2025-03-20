@@ -26,3 +26,15 @@ Change `Pawn` to `Ignore` and change `PushPawn` to `Block`.
 > This setting expects all Pawns to use PushPawn
 > <br>Otherwise, you may want to change these settings on the Character's Collision Capsule instead
 > <br>Or, add an additional preset for them to use
+
+# Ability Creation
+
+Create a gameplay ability derived from `GA_PushPawn_Scan`
+
+For this guide we will call it `GA_DemoPushPawn_Scan`
+
+![image](https://github.com/user-attachments/assets/68f21341-9969-44e4-b707-fbf80bc9fa64)
+
+Set the `TraceChannel` to `PushPawn`
+
+![image](https://github.com/user-attachments/assets/bb60607f-ae35-475d-a041-1ac6cba90cd4)
