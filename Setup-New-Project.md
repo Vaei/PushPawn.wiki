@@ -65,18 +65,3 @@ Open your character blueprint and add the AbilitySystem
 > [!TIP]
 > C++ users should add this in C++ and implement the `IAbilitySystemInterface`
 > <br>Then override `GetAbilitySystemComponent()` to return your ASC
-
-# Add PushPawn Trace Channel
-
-Edit ➜ Project Settings ➜ Collision ➜ New Trace Channel...
-
-Add PushPawn as a Trace Channel with Default Response set to `Ignore`
-
-Modify the `Pawn` profile to `Ignore` `Pawn` and `Block` `PushPawn`
-
-> [!WARNING]
-> Do not accidentally add this as an object channel
-
-![UnrealEditor_2025-03-19_18-19-38](https://github.com/user-attachments/assets/ef475a7b-eec8-4436-bab6-993d4ba11471)
-
-![UnrealEditor_2025-03-19_18-21-51](https://github.com/user-attachments/assets/49b6682a-5bb3-4c2e-a962-7bfa8fa2bbf6)
