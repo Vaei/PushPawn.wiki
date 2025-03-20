@@ -148,6 +148,19 @@ void AMyCharacter::GatherPushOptions(const FPushQuery& PushQuery, FPushOptionBui
 }
 ```
 
+# Assign Abilities
+
+If we tested right now, it would work but you wouldn't see any pushing because the native abilities don't have curve assets assigned which gives them an abysmally small push strength.
+
+We assigned native abilities, but there are BP derived abilities that are fully setup.
+
+Open your character blueprint and assign the `GA_` prefixed versions instead.
+
+![UnrealEditor-Win64-DebugGame_2025-03-20_17-24-51](https://github.com/user-attachments/assets/90e0b8f2-966b-48eb-a2ca-2b4a123bb5c6)
+
+> [!CAUTION]
+> Do not accidentally assign the versions with `_BP` suffixes, they have complete functionality implementation in BP and do not perform well
+
 # Testing
 
 You can Play-in-Editor and it should now work! Run into another Pawn and watch as you push each other away.
