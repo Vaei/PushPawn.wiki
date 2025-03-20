@@ -3,13 +3,10 @@
 > [!IMPORTANT]
 > It is expected you have completed [Setup New Project](https://github.com/Vaei/PushPawn/wiki/Setup-New-Project) and [PushPawn Setup](https://github.com/Vaei/PushPawn/wiki/PushPawn-Setup)
 
-> [!NOTE]
-> For the purpose of this guide, the character is `AMyCharacter : public ACharacter`
-
 # C++ Setup
 
 ## Build.cs
-Add "PushPawn" to your `PrivateDependencyModuleNames` or `PublicDependencyModuleNames`.
+Add `"PushPawn"` to your `PrivateDependencyModuleNames` or `PublicDependencyModuleNames`.
 
 Private is sufficient for the purpose of this tutorial, but if you want to extend your own abilities then you'll want public.
 
