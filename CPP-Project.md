@@ -113,7 +113,7 @@ virtual bool CanBePushedBy(const AActor* PusherActor) const override { return /*
 virtual FVector GetPusheeAcceleration() const override;
 virtual FVector GetPusheeVelocity() const override { return GetVelocity(); }
 virtual bool IsPusheeMovingOnGround() const override;
-virtual FCollisionShape GetPusheeCollisionShape() const override;
+virtual FCollisionShape GetPusheeCollisionShape(FQuat& ShapeRotation) const override;
 virtual FOnPushPawnScanPaused* GetPushPawnScanPausedDelegate() override { return &OnPushPawnScanPaused; }
 /* ~IPusheeInstigator Interface */
 
@@ -137,9 +137,9 @@ bool AMyCharacter::IsPusheeMovingOnGround() const
 	return GetCharacterMovement() ? GetCharacterMovement()->IsMovingOnGround() : false;
 }
 
-FCollisionShape AMyCharacter::GetPusheeCollisionShape() const
+FCollisionShape AMyCharacter::GetPusheeCollisionShape(FQuat& ShapeRotation) const
 {
-	return UPushStatics::GetDefaultPusheeCollisionShape(this, EPushCollisionType::Capsule, GetRootComponent());
+	return UPushStatics::GetDefaultPusheeCollisionShape(this, ShapeRotation, EPushCollisionType::Capsule, GetRootComponent());
 }
 
 void AMyCharacter::GatherPushOptions(const FPushQuery& PushQuery, FPushOptionBuilder& OptionBuilder)
