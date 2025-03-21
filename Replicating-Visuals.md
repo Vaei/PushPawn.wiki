@@ -8,6 +8,8 @@
 
 For visuals in a multiplayer game when working with GAS, we use [Gameplay Cues](https://github.com/tranek/GASDocumentation?tab=readme-ov-file#concepts-gc)
 
+TODO TODO TODO
+
 # Other Methods
 
 Other methods are not covered here because if you're using PushPawn then you're using GAS, and if you're using GAS then Gameplay Cues are the correct way to apply visuals.
