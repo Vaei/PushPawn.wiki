@@ -1,6 +1,14 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-## Changing Collision Size
+# Synchronization
+
+PushPawn does not perpetually remain completely in sync between server and client. It makes a best effort that gets great results, however with consistent repeated push actions, sometimes there will be corrections. This is expected and by design. Even with high latency in the realm of 150-200ms the player experience will be great especially compared to not having predicted collisions at all!
+
+This is tested and actively used in production without any player complaints whatsoever.
+
+[There is a little more information here on net syncing](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters#net-sync--advanced-)
+
+# Changing Collision Size
 
 > [!IMPORTANT]
 > If the collision dimensions change between prediction frames it can de-sync
