@@ -1,8 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> The best way to learn how to produce custom push actions is to look at the included actions
-> <br>Additional functionality isn't covered here for that reason
+> The best way to learn how to produce custom push actions is to look at the included `_BP` actions
 
 > [!CAUTION]
 > You can create custom push actions in both BP and C++ however for performance reasons C++ is highly recommended
@@ -22,3 +21,8 @@ When inheriting any of the existing Push Actions you can generally use the data 
 
 ![UnrealEditor_2025-03-21_17-08-01](https://github.com/user-attachments/assets/02ba7245-f439-4ea7-a400-2a8ad5ec97ea)
 
+# Additional Functionality
+
+> [!IMPORTANT]
+> Look at the included `_BP` actions for common functionality
+> <br>This section only covers what cannot be reasonably included with the demo
