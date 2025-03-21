@@ -1,5 +1,10 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
+# Demo Content
+
+> [!WARNING]
+> The demo content can't work out of the box, check the instructions inside the demo level!
+
 # Installation
 
 ## Pre-Compiled Binaries
