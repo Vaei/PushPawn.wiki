@@ -42,4 +42,8 @@ By default PushPawn will apply a force over time that moves us away from our Pus
 
 `StrengthScalar` scales the result of the `VelocityToStrengthCurve` to make tuning easier. It is also the direct strength value if `VelocityToStrengthCurve` is null.
 
-In some cases you might not want the center-point of a character to be traversal or for characters to run too far inside each other, especially if you have a large boss-type monster. `DistanceToStrength` Curve is well-suited to this use-case. By default it is not used but you may want to use this, its very useful!
+In some cases you might not want the center-point of a character to be traversal or for characters to run too far inside each other, especially if you have a large boss-type monster. `DistanceToStrength` curve is well-suited to this use-case.
+
+> [!TIP]
+> By default `DistanceToStrength` curve is not used but you may want this, its very useful!
+> <br>The included `CV_PushPawn_DistanceToStrength` will make the pusher a lot firmer near the center if you assign it to `PushParams` in your push action ability
