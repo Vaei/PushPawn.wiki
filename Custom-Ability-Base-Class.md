@@ -3,14 +3,11 @@
 > [!IMPORTANT]
 > This guide will assist you if you need your abilities to inherit from an ability base class that isn't `UGameplayAbility`
 
-> [!TIP]
-> PushPawn handles ability activation itself - give the scan ability and it handles the rest
-
 > [!NOTE]
-> So long as you don't specifically error/assert/check for non-base class ability then this is always the case
-> <br>Applies to LyraShooter in particular
+> PushPawn handles ability activation itself, you only need to `GiveAbility(ScanAbility)`
+> <br>So long as you don't specifically error/assert/check for non-base class ability then this is always the case
 
-LyraShooter requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in PushPawn cannot do, as PushPawn is a plugin.
+Lyra requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in PushPawn cannot do, as PushPawn is a plugin. Lyra is primarily why this guide exists.
 
 ## Easy Difficulty Option
 > [!TIP]
