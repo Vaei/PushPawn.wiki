@@ -19,14 +19,12 @@
   * [a. C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
   * [b. Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 * [Troubleshooting](https://github.com/Vaei/PushPawn/wiki/Troubleshooting)
+* [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 
 ## General Guides
 * [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters)
 * [Custom Action Functionality](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
-
-## Advanced Guides
-* [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 
 ## Misc. Guides
 * [Idle Priority Setup](https://github.com/Vaei/PushPawn/wiki/Idle-Priority-Setup)
