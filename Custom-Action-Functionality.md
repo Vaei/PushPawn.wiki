@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > The best way to learn how to produce custom push actions is to look at the included actions
-> <br>This guide only covers extracting data, because everything else is covered by the included actions
+> <br>This guide doesn't cover additional functionality, because everything else is covered by the included actions
 
 > [!CAUTION]
 > You can create custom push actions in both BP and C++ however for performance reasons C++ is highly recommended
