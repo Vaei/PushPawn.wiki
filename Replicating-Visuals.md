@@ -1,7 +1,8 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> PushPawn uses abilities to apply functionality, however abilities only execute on the local client and on the server
+> PushPawn uses abilities to apply pushing functionality
+> <br>Abilities only execute on the local client and on the server
 > <br>Abilities do not execute on simulated proxies
 
 # Gameplay Cues
