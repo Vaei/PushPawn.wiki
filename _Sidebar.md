@@ -19,6 +19,7 @@
   * [a. C++ Project](https://github.com/Vaei/PushPawn/wiki/CPP-Project)
   * [b. Blueprint Project](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 * [Troubleshooting](https://github.com/Vaei/PushPawn/wiki/Troubleshooting)
+* [Replicating Visuals](https://github.com/Vaei/PushPawn/wiki/Replicating-Visuals)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
 
 ## General Guides
