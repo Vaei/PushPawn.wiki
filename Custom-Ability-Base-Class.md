@@ -9,7 +9,7 @@
 
 Lyra requires all abilities extend from `ULyraGameplayAbility`, which the abilities included in PushPawn cannot do, as PushPawn is a plugin. Lyra is primarily why this guide exists.
 
-## Easy Difficulty Option
+## Easy Difficulty Option [ Recommended ]
 > [!TIP]
 > You can simply provide consideration in your code-base to allow abilities derived from `UPushPawn_Ability`
 > <br>How difficult, and how much of a chore that is, really depends on your own project
