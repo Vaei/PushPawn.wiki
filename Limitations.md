@@ -15,7 +15,7 @@ This is tested and actively used in production without any player complaints wha
 
 For most use-cases sending this data would be an unnecessary bandwidth cost. The results are still reasonable without it even during crouch or prone because it is not a "brick wall" collision.
 
-It should be possible to add this. At minimum, you will need to add the shape dimensions to `FPushOption` through `IPusheeInstigator::GatherPushOptions`. More work will be required.
+It should be possible to add this. [Learn how to send data to the ability.](https://github.com/Vaei/PushPawn/wiki/Sending-Additional-Data)
 
 > [!WARNING]
 > This has not been tested nor attempted in any manner, this is only theory
