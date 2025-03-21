@@ -31,4 +31,15 @@ PushPawn eventually becomes out of sync between server and client. PushPawn auto
 > [!NOTE]
 > `My Pawn` requests the `Other Pawn` to push away `My Pawn`
 
-TODO
+By default PushPawn will apply a force over time that moves us away from our Pusher.
+
+`Duration` controls how long this force is continuously applied for.
+
+`VelocityToStrengthCurve` determines how strong this force is upon each application (tick) based on our current velocity. By default, the faster we're moving, the harder we're pushed away. This means the push force counteracts our attempt to move through our target.
+
+> [!TIP]
+> This provides a soft organic collision feel which is satisfying and feels like you're really trying to shove your way past.
+
+`StrengthScalar` scales the result of the `VelocityToStrengthCurve` to make tuning easier. It is also the direct strength value if `VelocityToStrengthCurve` is null.
+
+In some cases you might not want the center-point of a character to be traversal or for characters to run too far inside each other, especially if you have a large boss-type monster. `DistanceToStrength` Curve is well-suited to this use-case. By default it is not used but you may want to use this, its very useful!
