@@ -26,5 +26,5 @@
 * [Custom Action Functionality](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
 
-## Misc. Guides
+## Custom Setup Guides
 * [Idle Priority Setup](https://github.com/Vaei/PushPawn/wiki/Idle-Priority-Setup)
