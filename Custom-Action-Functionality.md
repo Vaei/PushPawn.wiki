@@ -26,3 +26,11 @@ When inheriting any of the existing Push Actions you can generally use the data 
 > [!IMPORTANT]
 > Look at the included `_BP` actions for common functionality
 > <br>This section only covers what cannot be reasonably included with the demo
+
+## Proc Hit React
+
+TODO
+
+## Text Reaction
+
+TODO
