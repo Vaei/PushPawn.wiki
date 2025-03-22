@@ -9,6 +9,7 @@
 
 > [!TIP]
 > This implementation exists in the PushPawn demo content if you want to test it or copy it
+> <br>Enable `UseIdlePrioritySystem` on `BP_PushPawnDemoCharacter` to test the system
 
 # Bindings
 
