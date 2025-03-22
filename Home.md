@@ -1,5 +1,14 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
+# Overview
+
+> [!IMPORTANT]
+> Net-predicted organic soft collisions for great game-feel and no de-syncing when running near other pawns!
+
+Browse this Wiki using the sidebar to learn how to make use of PushPawn.
+
+[About the Author](https://vaei.github.io/)
+
 # Features
 
 [List of Features Here](https://github.com/Vaei/PushPawn?tab=readme-ov-file#features)
