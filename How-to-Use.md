@@ -3,7 +3,7 @@
 # Demo Content
 
 > [!WARNING]
-> The demo content can't work out of the box, check the instructions inside the demo level!
+> Demo content requires a few project-level setup steps! Check the instructions inside the demo level
 
 # Installation
 
