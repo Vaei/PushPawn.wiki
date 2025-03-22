@@ -4,7 +4,7 @@
 
 PushPawn does not perpetually remain completely in sync between server and client. It makes a best effort that gets great results, however with consistent repeated push actions, sometimes there will be non-disruptive corrections. This is expected and by design. Even with high latency in the realm of 150-200ms the player experience will be great especially compared to not having predicted collisions at all!
 
-This is tested and actively used in production without any player complaints whatsoever.
+This is tested and actively used in production without any player complaints whatsoever despite considerable net optimization and a large world.
 
 # Changing Collision Size
 
