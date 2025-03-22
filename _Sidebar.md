@@ -23,6 +23,7 @@
 ## General Guides
 * [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters)
 * [Replicating Visuals](https://github.com/Vaei/PushPawn/wiki/Replicating-Visuals)
+* [Push Animations](https://github.com/Vaei/PushPawn/wiki/Push-Animations)
 * [Runtime Conditionals](https://github.com/Vaei/PushPawn/wiki/Runtime-Conditionals)
 * [Custom Action Functionality](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
 
