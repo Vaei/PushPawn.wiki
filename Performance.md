@@ -3,7 +3,8 @@
 ## Optimization
 
 > [!IMPORTANT]
-> Push Pawn activates abilities whenever two pawns come into contact, which means that the activation can be numerous
+> Push Pawn activates abilities whenever two pawns come into contact
+> <br>This means that ability activations can be numerous
 
 As of 2.0.0 abilities with lightweight implementations and C++ only are available for this reason.
 
