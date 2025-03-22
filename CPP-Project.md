@@ -110,6 +110,8 @@ Implement interfaces:
 /* IPusheeInstigator Interface */
 virtual bool IsPushable() const override { return !IsPendingKillPending() && !IsDead(); }
 virtual bool CanBePushedBy(const AActor* PusherActor) const override { return /* !PusherCharacter->IsDead() */ true; }
+virtual float GetPusheeStrengthScalar() const override { return 1.f; }
+virtual bool GetPusheeStrengthOverride(float& Strength) const override { return false; }
 virtual FVector GetPusheeAcceleration() const override;
 virtual FVector GetPusheeVelocity() const override { return GetVelocity(); }
 virtual bool IsPusheeMovingOnGround() const override;
@@ -122,6 +124,8 @@ virtual void GatherPushOptions(const FPushQuery& PushQuery, FPushOptionBuilder& 
 virtual void CustomizePushEventData(const FGameplayTag& PushEventTag, FGameplayEventData& InOutEventData) override {}
 virtual bool IsPushCapable() const override { return !IsPendingKillPending() && !IsDead(); }
 virtual bool CanPushPawn(const AActor* PusheeActor) const override { return /* !PusheeCharacter->IsDead() */ true; }
+virtual float GetPusherStrengthScalar() const override { return 1.f; }
+virtual bool GetPusherStrengthOverride(float& Strength) const override { return false; }
 /* ~IPusherTarget Interface */
 ```
 
