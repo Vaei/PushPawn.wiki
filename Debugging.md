@@ -1,6 +1,20 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
-## CVars
+# CVars
+
+## Generic
+
+> [!TIP]
+> `p.PushPawn.Disable`
+> <br>Disable PushPawn. Will continue running tasks, but Pushes will never occur
+
+> [!TIP]
+> `p.PushPawn.DisableVelocityScaling`
+> <br>Disable PushPawn velocity based strength scalar
+
+> [!TIP]
+> `p.PushPawn.DisableDistanceScaling`
+> <br>Disable PushPawn distance based strength scalar
 
 ### Actions
 > [!TIP]
@@ -8,7 +22,7 @@
 > <br>Draws arrows showing the push direction.
 > <br>`1` enables drawing for sim proxies and local client, `2` enables for local client only
 
-### Scanning
+## Scanning
 
 > [!TIP]
 > `p.PushPawn.Scan.Debug.Draw`
