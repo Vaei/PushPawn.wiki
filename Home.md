@@ -13,6 +13,16 @@ Browse this Wiki using the sidebar to learn how to make use of PushPawn.
 
 [List of Features Here](https://github.com/Vaei/PushPawn?tab=readme-ov-file#features)
 
+## Difficulty Level
+> [!NOTE]
+> **Intermediate** :triumph: for Blueprint based projects
+> <br>Blueprint only projects can use PushPawn
+> <br>Must have a functional Ability System Component
+
+> [!CAUTION]
+> **Advanced** :cursing_face: for C++ users
+> <br>Beginners will struggle with this considerably
+
 # Abilities
 
 ## PushPawn_Scan
