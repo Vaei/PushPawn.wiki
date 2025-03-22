@@ -12,17 +12,6 @@
 > [!WARNING]  
 > Earlier versions have not been tested
 
-## Difficulty Level
-> [!NOTE]
-> **Intermediate** :triumph: for Blueprint based projects
-> <br>Blueprint only projects can use PushPawn
-> <br>C++ highly recommended for performance, if possible
-> <br>Must have a functional Ability System Component
-
-> [!CAUTION]
-> **Advanced** :cursing_face: for C++ users
-> <br>Beginners will struggle with this considerably
-
 ## UCharacterMovementComponent
 > [!NOTE]
 > The default PushPawn Push Action uses root motion sources to apply a force.
