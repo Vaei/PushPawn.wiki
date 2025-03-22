@@ -45,24 +45,24 @@ FPushPawnCollisionShapeHelper AMyCharacter::K2_GetDefaultPusheeCollisionShape(EP
 }
 ```
 
-# Add a Box
+# Add a Collider
 Start by adding the shape component you wish to use to your Pawn:
 * BoxComponent
 * CapsuleComponent
 * SphereComponent
 
-This should generally be parented under your root component. For the sake of this guide, it is a BoxComponent named `PushPawnBox`.
+This should generally be parented under your root component. For the sake of this guide, it is a `UBoxComponent` named `PushPawnBox`.
+
+> [!IMPORTANT]
+> Change your root `CapsuleComponent` to **ignore** `PushPawn`
+> <br><br>![UnrealEditor-Win64-DebugGame_2024-10-22_17-12-23](https://github.com/user-attachments/assets/4ec4eba1-a10a-4f4f-9fc8-93234e191ee5)
+
+> [!IMPORTANT]
+> Change your `PushPawnBox` to **block** `PushPawn` and **ignore** all other channels
+> <br><br>![UnrealEditor-Win64-DebugGame_2024-10-22_17-14-08](https://github.com/user-attachments/assets/0671aa14-da1e-4648-baef-c9da65d5a40e)
 
 > [!NOTE]
-> It may be appropriate to set the PushPawnBox ObjectType to Pawn, but it does not matter
-
-> [!IMPORTANT]
-> Change your root capsule to **ignore** PushPawn
-> <br>![UnrealEditor-Win64-DebugGame_2024-10-22_17-12-23](https://github.com/user-attachments/assets/4ec4eba1-a10a-4f4f-9fc8-93234e191ee5)
-
-> [!IMPORTANT]
-> Change your PushPawnBox to **block** PushPawn and **ignore** all other channels
-> <br>![UnrealEditor-Win64-DebugGame_2024-10-22_17-14-08](https://github.com/user-attachments/assets/0671aa14-da1e-4648-baef-c9da65d5a40e)
+> It may be appropriate to set the `PushPawnBox` `ObjectType` to `Pawn`, but it does not matter
 
 > [!TIP]
 > Creating collision profiles may be cleaner than directly changing the blueprint
