@@ -34,7 +34,7 @@ We create two Gameplay Cues with matching `Gameplay Cue Tag`:
 > [!NOTE]
 > Only `GetPushed` is shown, for `DoPush` you can flip everything around -- swap the `Pusher` and `Pushee`.
 
-We can retrieve and cast our characters during `On Burst` like so:
+We can retrieve and cast our characters during `OnBurst()` like so:
 
 ![image](https://github.com/user-attachments/assets/e54ccff3-dd5d-4ff9-bac9-57b92debb1ee)
 
