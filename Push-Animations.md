@@ -38,5 +38,11 @@ We can retrieve and cast our characters during `On Burst` like so:
 
 ![image](https://github.com/user-attachments/assets/e54ccff3-dd5d-4ff9-bac9-57b92debb1ee)
 
-> [!WARNING]
-> 
+And now we can play a montage:
+
+![image](https://github.com/user-attachments/assets/7a039e74-b0b7-4949-8dba-80a947948463)
+
+Of course, you would have to assign actual montages based on the cardinals!
+
+> [!TIP]
+> If you are doing DoPush instead, connect `Pusher` to `FromActor` and `Pushee` to `ToActor` for `GetPushDirection()`
