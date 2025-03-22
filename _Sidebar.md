@@ -23,11 +23,11 @@
 ## General Guides
 * [Ability Parameters](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters)
 * [Replicating Visuals](https://github.com/Vaei/PushPawn/wiki/Replicating-Visuals)
+* [Runtime Conditionals](https://github.com/Vaei/PushPawn/wiki/Runtime-Conditionals)
 * [Custom Action Functionality](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality)
 
 ## Advanced Guides
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
 * [Idle Priority Setup](https://github.com/Vaei/PushPawn/wiki/Idle-Priority-Setup)
-* [Runtime Conditionals](https://github.com/Vaei/PushPawn/wiki/Runtime-Conditionals)
 * [Sending Additional Data](https://github.com/Vaei/PushPawn/wiki/Sending-Additional-Data)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
