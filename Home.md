@@ -3,25 +3,23 @@
 # Abilities
 
 ## PushPawn_Scan
-Held by the Pushee and used to find nearby Pushers.
+Held by the `Pushee` and used to find any nearby `Pusher`.
 
 > [!TIP]
 > Make sure to change the TraceChannel at minimum!
 
 ## PushPawn_Action
-Held by the Pusher and is given via `GiveAbility` to the Pushee to apply a force to them.
+Held by the `Pusher` and is given via `GiveAbility` to the `Pushee` to apply a force to them and maybe more.
 
 > [!TIP]
-> There are many ways this can be implemented, look at the blueprint for more information.
-
-> [!TIP]
-> Different Pushers can have their own versions of this ability.
+> Different Pushers can have their own versions of this ability
+> <br>There are [many ways](https://github.com/Vaei/PushPawn/wiki/Custom-Action-Functionality) this can be implemented
 
 > [!NOTE]
 > This is where you define what actually happens
 > <br>You could play a root motion animation when pushed back instead
-> <br>Or, simply change the strength or duration of the push
-> <br>Or, change other settings to get the behaviour you desire.
+> <br>Or change the strength or duration of the push
+> <br>Or change other settings to get the behaviour you desire
 
 # Ability Tasks
 ## AbilityTask_PushPawnScan
