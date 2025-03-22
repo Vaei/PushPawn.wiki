@@ -47,7 +47,7 @@ const FPushPawnAbilityTargetData& PushTargetData = static_cast<const FPushPawnAb
 ```
 
 > [!WARNING]
-> Your index will not be 0 ( `Get(0)` )
+> Your index will not be `Get(0)`
 
 If you send target data that is always sent, you can retrieve your target data by counting backwards: `EventData.TargetData.Get(Event.TargetData.Num() - 1);`
 
