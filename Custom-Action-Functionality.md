@@ -16,11 +16,15 @@ For the data you work with to be properly predicted it needs to be sent as a pay
 
 # Retrieving Data
 
-These are the available nodes for extracting event data into usable properties:
+## Extract Data Nodes
 
 ![image](https://github.com/user-attachments/assets/507de585-8e74-41c4-afde-80b7c433b260)
 
-And these are available nodes for processing data based on PushPawn's intended design:
+## Process Data Nodes
+
+> [!NOTE]
+> These nodes exist based on PushPawn's out-of-the-box design
+> <br>You may want to create your own
 
 ![UnrealEditor-Win64-DebugGame_2025-03-22_17-53-07](https://github.com/user-attachments/assets/4f9ac68b-16ed-4e81-9f36-5317d2ddbca4)
 
