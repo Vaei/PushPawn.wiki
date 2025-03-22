@@ -28,6 +28,6 @@
 ## Advanced Guides
 * [Custom Shape Collisions](https://github.com/Vaei/PushPawn/wiki/Custom-Shape-Collisions)
 * [Idle Priority Setup](https://github.com/Vaei/PushPawn/wiki/Idle-Priority-Setup)
-* [Runtime Strength Changes](https://github.com/Vaei/PushPawn/wiki/Runtime-Strength-Changes)
+* [Runtime Conditionals](https://github.com/Vaei/PushPawn/wiki/Runtime-Conditionals)
 * [Sending Additional Data](https://github.com/Vaei/PushPawn/wiki/Sending-Additional-Data)
 * [Custom Ability Base Class](https://github.com/Vaei/PushPawn/wiki/Custom-Ability-Base-Class)
