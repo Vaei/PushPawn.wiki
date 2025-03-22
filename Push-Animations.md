@@ -40,9 +40,9 @@ We can retrieve and cast our characters during `On Burst` like so:
 
 And now we can play a montage:
 
-![image](https://github.com/user-attachments/assets/7a039e74-b0b7-4949-8dba-80a947948463)
+![UnrealEditor-Win64-DebugGame_2025-03-22_20-04-35](https://github.com/user-attachments/assets/46e68d51-eb40-4933-8864-e081fc5c89d6)
 
 Of course, you would have to assign actual montages based on the cardinals!
 
 > [!TIP]
-> If you are doing DoPush instead, connect `Pusher` to `FromActor` and `Pushee` to `ToActor` for `GetPushDirection()`
+> If you are doing DoPush instead, connect `Pusher` to `ToActor` and `Pushee` to `FromActor` for `GetPushDirection()`
