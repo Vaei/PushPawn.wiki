@@ -23,6 +23,12 @@ Browse this Wiki using the sidebar to learn how to make use of PushPawn.
 > **Advanced** :cursing_face: for C++ users
 > <br>Beginners will struggle with this considerably
 
+## Minimum Engine Version
+
+> [!Important]
+> Supports UE5.3+
+> <br>[More Information Here](https://github.com/Vaei/PushPawn/wiki/Requirements#minimum-engine-version)
+
 # Abilities
 
 ## PushPawn_Scan
