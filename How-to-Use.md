@@ -3,7 +3,8 @@
 # Demo Content
 
 > [!WARNING]
-> Demo content requires a few project-level setup steps! Check the instructions inside the demo level
+> Demo content requires a few project-level setup steps!
+> <br>Check the instructions inside the demo level
 
 # Installation
 
