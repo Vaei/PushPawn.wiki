@@ -21,7 +21,10 @@ How you approach this is up to you. For the purpose of this guide there will be 
 
 We derive from an existing push ability and trigger the Gameplay Cue like so:
 
-![UnrealEditor-Win64-DebugGame_2025-03-22_18-07-15](https://github.com/user-attachments/assets/cb94f1d0-fa96-4d80-b28b-21c31c773f97)
+![image](https://github.com/user-attachments/assets/f3d8c115-4127-4618-97ee-36e9fd3db5b1)
+
+> [!CAUTION]
+> Always `IsValid()` check both in case they get destroyed during ability activation
 
 We create two Gameplay Cues with matching `Gameplay Cue Tag`:
 
