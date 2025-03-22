@@ -11,7 +11,13 @@
 
 # Setup
 
-Generally you will want a gameplay cue both for getting pushed and for doing the pushing. However, it might not be required, as we pass in both the `Pusher` and `Pushee` to both, it depends if you are OK with playing an animation on a character the Gameplay Cue was _not_ triggered on, and what kind of fidelity you want.
+You can have a gameplay cue each for getting pushed and for doing the pushing. In this case you'd be playing visuals on the actor you execute the gameplay cue on.
+
+However, we pass in both the Pusher and Pushee when triggering a Gameplay Cue on either, so in theory it might be acceptable to play visuals on the actor the gameplay cue wasn't executed on.
+
+How you approach this is up to you. For the purpose of this guide there will be a gameplay cue executed on each.
+
+# Ability
 
 We derive from an existing push ability and trigger the Gameplay Cue like so:
 
@@ -22,3 +28,15 @@ We create two Gameplay Cues with matching `Gameplay Cue Tag`:
 ![image](https://github.com/user-attachments/assets/b951746a-96d6-4692-83a8-65d0b7136311)
 
 ![UnrealEditor-Win64-DebugGame_2025-03-22_18-08-32](https://github.com/user-attachments/assets/9b037de5-6e91-4a11-ae71-d0496f3f96aa)
+
+# Gameplay Cue
+
+> [!NOTE]
+> Only Get Pushed is shown, for Do Push you can flip everything around -- swap the `Pusher` and `Pushee`.
+
+We can retrieve and cast our characters during `On Burst` like so:
+
+![image](https://github.com/user-attachments/assets/e54ccff3-dd5d-4ff9-bac9-57b92debb1ee)
+
+> [!WARNING]
+> 
