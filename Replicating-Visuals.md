@@ -1,6 +1,9 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PushPawn/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
+> Learn how to play visual effects from PushPawn Action Abilities
+
+> [!NOTE]
 > PushPawn uses abilities to apply pushing functionality
 > <br>Abilities only execute on the local client and on the server
 > <br>Abilities do not execute on simulated proxies
