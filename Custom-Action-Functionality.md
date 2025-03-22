@@ -10,7 +10,7 @@
 > The blueprint version is identical in terms of functionality and is a great preview for how to extract data and work with it!
 > <br>It also provides examples of functionality you can add such as playing a push montage, or a get pushed montage
 
-# Foreword
+# Context
 
 For the data you work with to be properly predicted it needs to be sent as a payload. Retrieving the data from within the ability is not predicted and can result in de-sync.
 
