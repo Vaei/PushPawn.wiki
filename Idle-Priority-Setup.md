@@ -5,7 +5,7 @@
 > <br>Collision only occurs when idle, and only the last moving player gets pushed
 
 > [!NOTE]
-> For accessibility this guide starts from the [Blueprint Third Person Setup](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
+> This guide starts from the [Blueprint Third Person Setup](https://github.com/Vaei/PushPawn/wiki/Blueprint-Only-Project)
 
 > [!TIP]
 > This implementation exists in the PushPawn demo content if you want to test it or copy it
