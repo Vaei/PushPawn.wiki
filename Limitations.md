@@ -6,8 +6,6 @@ PushPawn does not perpetually remain completely in sync between server and clien
 
 This is tested and actively used in production without any player complaints whatsoever.
 
-[There is more information here on net syncing](https://github.com/Vaei/PushPawn/wiki/Ability-Parameters#net-sync--advanced-)
-
 # Changing Collision Size
 
 > [!IMPORTANT]
