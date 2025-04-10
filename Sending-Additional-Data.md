@@ -56,7 +56,20 @@ The only time it becomes difficult is if you also conditionally add target data 
 > [!TIP]
 > If you never return anything than `1.0` from `GetPusheeStrengthScalar()` or `GetPusherStrengthScalar()` and never return `true` from `GetPusheeStrengthOverride()` or `GetPusherStrengthOverride()` then PushPawn will never conditionally add the Strength data and the length will always be 1
 
-In this case you will need to send an additional byte: `uint8 NumCustomTargetData` and use that to work out how far to count backwards, and what indices pertain to your custom data. Unfortunately `FGameplayEventData` does not have something usable unless you want to cast `EventMagnitude`. You will likely need to send an additional data simply to record this byte.
+In this case you will need to retrieve your data by using the struct comparison:
+
+```cpp
+for (const TSharedPtr<FGameplayAbilityTargetData>& Data : TargetData.Data)
+{
+	if (Data.IsValid())
+	{
+		if (Data->GetScriptStruct() == FMyAbilityTargetData::StaticStruct())
+		{
+			return *static_cast<FMyAbilityTargetData*>(Data.Get());
+		}
+	}
+}
+```
 
 This is how PushPawn retrieves it's `FPushPawnAbilityStrengthTargetData`:
 
@@ -66,5 +79,5 @@ if (const FGameplayAbilityTargetData* RawStrengthData = EventData.TargetData.Get
 	const FPushPawnAbilityStrengthTargetData& PushStrengthTargetData = static_cast<const FPushPawnAbilityStrengthTargetData&>(*RawStrengthData);
 ```
 
-> [!TIP]
-> Truly unique implementations may want to avoid this complexity by forking PushPawn and modifying `UPushPawn_Scan_Base::TriggerPush()` and `UPushStatics::GetPushDataFromEventData()`
+> [!CAUTION]
+> You must not insert or add your data before PushPawn has finished adding it's own data
